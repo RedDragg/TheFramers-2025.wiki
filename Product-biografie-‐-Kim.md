@@ -113,7 +113,7 @@ Wat er met Sanne is besproken:
 
 ## 👩🏻‍💻 Week 3
 
-## Techniek 2
+## Techniek 3
 _ mei 2025 met Cyd_
 <details>
 toevoegen
@@ -125,7 +125,7 @@ Cyd heeft meerdere punten uitgelegd:
 </ul>
 </details>
 
-## Design 2
+## Design 3
 _ mei 2025 met Sanne_
 <details>
 toevoegen
@@ -140,7 +140,7 @@ Wat er met Sanne is besproken:
 
 ## 👩🏻‍💻 Week 4
 
-## Techniek 2
+## Techniek 4
 _ mei 2025 met Cyd_
 <details>
 toevoegen
@@ -152,7 +152,7 @@ Cyd heeft meerdere punten uitgelegd:
 </ul>
 </details>
 
-## Design 2
+## Design 4
 _ mei 2025 met Sanne_
 <details>
 toevoegen
@@ -167,7 +167,7 @@ Wat er met Sanne is besproken:
 
 ## 👩🏻‍💻 Week 5
 
-## Techniek 2
+## Techniek 5
 _ mei 2025 met Cyd_
 <details>
 toevoegen
@@ -179,7 +179,7 @@ Cyd heeft meerdere punten uitgelegd:
 </ul>
 </details>
 
-## Design 2
+## Design 5
 _ mei 2025 met Sanne_
 <details>
 toevoegen
