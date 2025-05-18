@@ -50,7 +50,8 @@ Een goed onderbouwd, toegankelijk en inclusief webconcept voor Framer Framed, ge
 
 </details>
 <img width="664" alt="Scherm­afbeelding 2025-05-18 om 13 38 43" src="https://github.com/user-attachments/assets/89fe4a72-6c68-4a5e-a606-c5c2bf1f5a06" />
-_bron: https://www.forbes.com/sites/jenniferpalumbo/2024/09/30/designing-a-more-neurodivergent-inclusive-world/_
+
+bron: https://www.forbes.com/sites/jenniferpalumbo/2024/09/30/designing-a-more-neurodivergent-inclusive-world/
 
 ## 👩🏻‍💻 Week 2
 ## 👩🏻‍💻 Week 3
