@@ -67,6 +67,20 @@ Cyd heeft meerdere punten uitgelegd:
 <li> Wat er in de README moet! </li>
 <li> Github projects </li>
 </ul>
+</details>
+
+## Design 1
+_15 mei 2025 met Sanne_
+<details>
+Voor het design gesprek is het belangrijk dat je je proces goed kunt uitleggen met onderbouwing van proces foto's, je Figma bestandje enzv. 
+<br>
+Wat er met Sanne is besproken:
+<br>
+<ul>
+<li> Opdracht uitleggen </li>
+<li> Elkaar feedback geven op hun werk </li>
+<li> Terugblik op de weekly nerd van de dag ervoor </li>
+</ul>
 
 </details>
 
