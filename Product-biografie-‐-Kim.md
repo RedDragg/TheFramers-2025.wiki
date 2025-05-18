@@ -1,6 +1,6 @@
 ## 👩🏻‍💻 Week 1
 
-Eerste meeting 
+Eerste meeting met opdrachtgever
 
 ## 👩🏻‍💻 Week 2
 ## 👩🏻‍💻 Week 3
