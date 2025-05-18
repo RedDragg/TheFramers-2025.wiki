@@ -10,7 +10,7 @@ Hij voerde het gesprek, heeft de 2 concepten uitgelegd.
 Main goal van de 2 concepten is onderzoek doen naar een specifieke doelgroep en voor die doelgroep de website opnieuw bouwen, ook op basis van de 50 WCAG richtlijnen. Hij gaf aan dat de website nu voldeed aan 20/50. 
 <br>
 Het plan was eerst dat ieder groepje 1 opdracht moest kiezen, maar opdracht 1 is niet helemaal een meesterproef project, dus ieder groepje gaat opdracht 2 uitvoeren. 
-<details>
+</details>
 
 **Opdracht 2 ** 
 <details>
