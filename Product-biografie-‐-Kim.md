@@ -53,6 +53,19 @@ Een goed onderbouwd, toegankelijk en inclusief webconcept voor Framer Framed, ge
 
 bron: https://www.forbes.com/sites/jenniferpalumbo/2024/09/30/designing-a-more-neurodivergent-inclusive-world/
 
+
+## Techniek 1
+_14 mei 2025 met Cyd_
+<details>
+Opdrachtgever is Cas Bool,
+<br>
+Hij voerde het gesprek, heeft de 2 concepten uitgelegd. 
+<br>
+Main goal van de 2 concepten is onderzoek doen naar een specifieke doelgroep en voor die doelgroep de website opnieuw bouwen, ook op basis van de 50 WCAG richtlijnen. Hij gaf aan dat de website nu voldeed aan 20/50. 
+<br>
+Het plan was eerst dat ieder groepje 1 opdracht moest kiezen, maar opdracht 1 is niet helemaal een meesterproef project, dus ieder groepje gaat opdracht 2 uitvoeren. 
+</details>
+
 ## 👩🏻‍💻 Week 2
 ## 👩🏻‍💻 Week 3
 ## 👩🏻‍💻 Week 4
