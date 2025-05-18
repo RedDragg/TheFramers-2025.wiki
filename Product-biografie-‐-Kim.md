@@ -85,6 +85,109 @@ Wat er met Sanne is besproken:
 </details>
 
 ## 👩🏻‍💻 Week 2
+
+## Techniek 2
+_ mei 2025 met Cyd_
+<details>
+toevoegen
+<br>
+Cyd heeft meerdere punten uitgelegd:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+</details>
+
+## Design 2
+_ mei 2025 met Sanne_
+<details>
+toevoegen
+<br>
+Wat er met Sanne is besproken:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+
+</details>
+
 ## 👩🏻‍💻 Week 3
+
+## Techniek 2
+_ mei 2025 met Cyd_
+<details>
+toevoegen
+<br>
+Cyd heeft meerdere punten uitgelegd:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+</details>
+
+## Design 2
+_ mei 2025 met Sanne_
+<details>
+toevoegen
+<br>
+Wat er met Sanne is besproken:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+
+</details>
+
 ## 👩🏻‍💻 Week 4
+
+## Techniek 2
+_ mei 2025 met Cyd_
+<details>
+toevoegen
+<br>
+Cyd heeft meerdere punten uitgelegd:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+</details>
+
+## Design 2
+_ mei 2025 met Sanne_
+<details>
+toevoegen
+<br>
+Wat er met Sanne is besproken:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+
+</details>
+
 ## 👩🏻‍💻 Week 5
+
+## Techniek 2
+_ mei 2025 met Cyd_
+<details>
+toevoegen
+<br>
+Cyd heeft meerdere punten uitgelegd:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+</details>
+
+## Design 2
+_ mei 2025 met Sanne_
+<details>
+toevoegen
+<br>
+Wat er met Sanne is besproken:
+<br>
+<ul>
+<li> Toevoegen </li>
+</ul>
+
+</details>
