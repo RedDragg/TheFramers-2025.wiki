@@ -12,7 +12,7 @@ Main goal van de 2 concepten is onderzoek doen naar een specifieke doelgroep en 
 Het plan was eerst dat ieder groepje 1 opdracht moest kiezen, maar opdracht 1 is niet helemaal een meesterproef project, dus ieder groepje gaat opdracht 2 uitvoeren. 
 </details>
 
-**Opdracht 2 ** 
+**Opdracht 2**
 <details>
 ## Opdrachtbeschrijving – Framer Framed Website voor Neurodivergente Doelgroep
 
