@@ -57,13 +57,15 @@ bron: https://www.forbes.com/sites/jenniferpalumbo/2024/09/30/designing-a-more-n
 ## Techniek 1
 _14 mei 2025 met Cyd_
 <details>
-Opdrachtgever is Cas Bool,
+Voor het gesprek over Techniek is het belangrijk om je voor te bereiden, maar aangezien het het eerste gesprek is, ging het dit gesprek meer over wat er de volgende keer van ons word verwacht bij zo'n gesprek. 
 <br>
-Hij voerde het gesprek, heeft de 2 concepten uitgelegd. 
+Cyd heeft meerdere punten uitgelegd:
 <br>
-Main goal van de 2 concepten is onderzoek doen naar een specifieke doelgroep en voor die doelgroep de website opnieuw bouwen, ook op basis van de 50 WCAG richtlijnen. Hij gaf aan dat de website nu voldeed aan 20/50. 
-<br>
-Het plan was eerst dat ieder groepje 1 opdracht moest kiezen, maar opdracht 1 is niet helemaal een meesterproef project, dus ieder groepje gaat opdracht 2 uitvoeren. 
+* Werken met Github in een groep 
+* Het opstellen van een code conventions
+* Wat er in de README moet!
+* Github projects 
+
 </details>
 
 ## 👩🏻‍💻 Week 2
