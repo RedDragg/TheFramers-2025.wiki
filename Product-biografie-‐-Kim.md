@@ -61,10 +61,12 @@ Voor het gesprek over Techniek is het belangrijk om je voor te bereiden, maar aa
 <br>
 Cyd heeft meerdere punten uitgelegd:
 <br>
-* Werken met Github in een groep 
-* Het opstellen van een code conventions
-* Wat er in de README moet!
-* Github projects 
+<ul>
+<li>* Werken met Github in een groep </li>
+<li> * Het opstellen van een code conventions </li>
+<li> * Wat er in de README moet! </li>
+<li> * Github projects </li>
+</ul>
 
 </details>
 
