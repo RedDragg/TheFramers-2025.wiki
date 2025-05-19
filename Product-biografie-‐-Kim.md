@@ -84,6 +84,9 @@ Wat er met Sanne is besproken:
 
 </details>
 
+<br>
+<br>
+
 ## 👩🏻‍💻 Week 2
 
 ## Techniek 2
@@ -110,6 +113,9 @@ Wat er met Sanne is besproken:
 </ul>
 
 </details>
+
+<br>
+<br>
 
 ## 👩🏻‍💻 Week 3
 
@@ -138,6 +144,9 @@ Wat er met Sanne is besproken:
 
 </details>
 
+<br>
+<br>
+
 ## 👩🏻‍💻 Week 4
 
 ## Techniek 4
@@ -165,6 +174,9 @@ Wat er met Sanne is besproken:
 
 </details>
 
+<br>
+<br>
+
 ## 👩🏻‍💻 Week 5
 
 ## Techniek 5
@@ -191,3 +203,6 @@ Wat er met Sanne is besproken:
 </ul>
 
 </details>
+
+<br>
+<br>
