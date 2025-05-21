@@ -1,11 +1,5 @@
 Welcome to the TheFramers-2025 wiki!
 
-Table of contents
-### [👩🏼‍💻 The team members](#👩🏼‍💻the-team-members)
-### [🔧 The tools](#🔧-tools)
-### [🤎 Code conventions](#🤎-code-conventions)
-### [🎞️ Week 1](#🎞️-week-1)
-
 Introduction
 
 
