@@ -1,8 +1,5 @@
-Welcome to the TheFramers-2025 wiki!
-
 ## Introduction
-
-
+Welcome to the TheFramers-2025 wiki! Follow along our process of creating a new concept and prototype for the data and content of the Framed Framed archive.
 
 ## 👩🏼‍💻 The team members
 
@@ -10,7 +7,7 @@ The team members of the project and their roles during.
 
 ### [Abby de Best](https://github.com/abbydebest)
 * Front-end development
-* Code conventions
+* Code conventions agent
 
 ### [Elton Irokromo]()
 * Front-end development
@@ -64,4 +61,30 @@ The team members of the project and their roles during.
 * Write read me in English
 
 ## 🎞️ Week 1
+### Debrief
+
+### Code review #1
+### Design review #1
+
+### What we did
+* 
+* Target group
+* Research
+* Concepts
+
+## 👩🏼‍💻 Week 2
+### Data 
+
+### Code review #2
+### Design review #2
+
+### What we did
+* Features
+
+#### MoSCoW Features
+*Must have*
+*Should have*
+*Could have*
+*Won't have*
+
 
