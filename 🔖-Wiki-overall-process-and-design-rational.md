@@ -23,7 +23,7 @@ The team members of the project and their roles during.
 
 ## 🎞️ Week 1
 
-### Debrief
+### FRAMER FRAMED Debrief
 Mon 12th May
 
 During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
@@ -156,7 +156,7 @@ Laurens:
 After pitching our concepts to each other, we decided to go with Kim's concepts, first the archive folder concept and the blueprint maps as a second concept. This because, we liked the realistic and logical way of navigating in both concepts. Which we though would be clear for our target group, who prefer predictiveness.
 
 ## 👩🏼‍💻 Week 2
-### Data 
+### FRAMER FRAMED Data 
 Mon 19th May
 
 During our second meet up with Framer Framed we briefly pitched our research and concepts. We received the question/feedback of how this specific concept would help our target group more then the current website. 
@@ -170,13 +170,13 @@ After this meeting, we started contemplating if our concept suited the vision an
 To continue working on our concept and prototype, we listed everything and features(that we could think of now) that needed to be build and assigned them amongst each other.
 
 * Abby
-*> 
+> 
 * Elton
-*>
+>
 * Kim
-*>
+>
 * Laurens
-*>
+>
 
 ### Code review #2
 
