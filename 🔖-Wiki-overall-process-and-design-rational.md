@@ -172,11 +172,11 @@ To continue working on our concept and prototype, we listed everything and featu
 * Abby
   * WCAG
 * Elton
-  *
+  * test
 * Kim
-  *
+  * test
 * Laurens
-  *
+  * test
 
 ### Code review #2
 
