@@ -25,6 +25,7 @@ The team members of the project and their roles during.
 
 ### Debrief
 Mon 12th May
+
 During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
 
 A debrief of the assignment options and their requirements:
@@ -33,20 +34,29 @@ A debrief of the assignment options and their requirements:
 During our code reviews we mainly presented the different assignment options and our thoughts on them. But we also discussed tools, techniques and ways to work together efficiently and well structured.
 
 To our individual code reviews #1:
+
 🤠 Abby
+
 Elton
+
 Kim
+
 Laurens
 
 ### Design review #1
 To our individual design reviews #1:
+
 🤠 Abby
+
 Elton
+
 Kim
+
 Laurens
 
 ### What we did
 * Debrief assignment
+
 To start, we went through the two different project options as a group. We initially decided to develop the first assignment, but after further reviewing this option with our lecturers and thoroughly discussing it ourself, we decided it wasn't suitable as a master thesis for web & development. 
 
 The first assignments requirements with the shortcomings and our considerations and thoughts:
@@ -62,7 +72,9 @@ The only way to make it suitable for our master thesis was to reframe it into a 
 Together we took a look at the different data, data types and endpoints we could find.
 
 The URL's with endpoints:
+
 🔗 Everything from 2024: https://archive.framerframed.nl/api/get-by-year/2024/0/143
+
 🔗 Data by id: https://archive.framerframed.nl/api/node-by-id/e1906cf4-f53a-4811-a139-c242c5b73731
 
 * Set up code conventions and Git usage
@@ -110,24 +122,35 @@ After our first code reviews we decided on some code conventions and methods and
 
 ## 🔧 Tools
 Editor: VsCode
+
 Templating framework: Liquid.JS
+
 Node
+
 Design: Figma
 
 * Target group
+
 To decide our target group, we choose between users with a visual- or mobile impairment or a cognitive disorder. Hence, we all recently designed for users with a visual or mobile impairment, we choose a new target group for us, with a cognitive disorder. Also, it is a frequently occurring disability, that is also much overlooked in webdesign and development and looking at the current Framer Framed website, with an overload of information and unusual navigation, a suitable target group. 
 
 * Concepts
+
 We then started on generating concepts for the website tailored to the target group. Everyone choose two or three specific cognitive disorders to do research on and design concepts for.
 
 * Research
+
 To our individual research:
+
 🤠 Abby: 
+
 Elton: 
+
 Kim: 
+
 Laurens:
 
 * Decide concept
+
 After pitching our concepts to each other, we decided to go with Kim's concepts, first the archive folder concept and the blueprint maps as a second concept. This because, we liked the realistic and logical way of navigating in both concepts. Which we though would be clear for our target group, who prefer predictiveness.
 
 ## 👩🏼‍💻 Week 2
@@ -144,10 +167,13 @@ After this meeting, we started contemplating if our concept suited the vision an
 * 
 
 #### MoSCoW Features
-*Must have*
-*Should have*
-*Could have*
-*Won't have*
+**Must have**
+
+**Should have**
+
+**Could have**
+
+**Won't have**
 
 ### Code review #2
 
@@ -155,6 +181,7 @@ After this meeting, we started contemplating if our concept suited the vision an
 
 
 New concept
+
 After our code and design reviews, we received quite some feedback on our concept and point of view on the project. We were still struggling with how to display the immense amount of data in a logical, information structured way. 
 We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. While in fact, it is better to 
 
