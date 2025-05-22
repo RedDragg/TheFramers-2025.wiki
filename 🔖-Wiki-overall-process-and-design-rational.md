@@ -61,19 +61,26 @@ The team members of the project and their roles during.
 * Write read me in English
 
 ## 🎞️ Week 1
+
 ### Debrief
+Mon 12th May
+
 
 ### Code review #1
 ### Design review #1
 
 ### What we did
-* 
+* Debrief assignment
+* Data review
+* Set up code conventions and Git usage
+* Concepts
 * Target group
 * Research
-* Concepts
+* Decide concept
 
 ## 👩🏼‍💻 Week 2
 ### Data 
+Mon 19th May
 
 ### Code review #2
 ### Design review #2
@@ -87,4 +94,6 @@ The team members of the project and their roles during.
 *Could have*
 *Won't have*
 
+New concept
+After our code and design reviews, we received quite some feedback on our concept and.
 
