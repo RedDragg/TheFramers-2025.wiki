@@ -64,19 +64,25 @@ The team members of the project and their roles during.
 
 ### Debrief
 Mon 12th May
+During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
 
+A debrief of the options in a couple of sentences:
 
 ### Code review #1
+During our code reviews we 
+
 ### Design review #1
 
 ### What we did
 * Debrief assignment
 * Data review
 * Set up code conventions and Git usage
-* Concepts
 * Target group
+* Concepts
 * Research
 * Decide concept
+
+The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual...) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest.
 
 ## 👩🏼‍💻 Week 2
 ### Data 
@@ -95,5 +101,6 @@ Mon 19th May
 *Won't have*
 
 New concept
-After our code and design reviews, we received quite some feedback on our concept and.
+After our code and design reviews, we received quite some feedback on our concept and point of view on the project. We were still struggling with how to display the immense amount of data in a logical, information structured way. 
+We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. While in fact, it is better to 
 
