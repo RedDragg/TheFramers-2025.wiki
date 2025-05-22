@@ -170,7 +170,7 @@ After this meeting, we started contemplating if our concept suited the vision an
 To continue working on our concept and prototype, we listed everything and features(that we could think of now) that needed to be build and assigned them amongst each other.
 
 * Abby
-> 
+> * WCAG
 * Elton
 >
 * Kim
