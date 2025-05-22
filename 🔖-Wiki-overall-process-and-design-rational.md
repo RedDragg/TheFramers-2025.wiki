@@ -69,6 +69,7 @@ con: whole minor was about custom code from scratch and making dynamic websites
 The only way to make it suitable for our master thesis was to reframe it into a website mirror with an experience tailored to a specific target group, so focused on human interaction design. All together we decided to take on the second, because we liked the idea of working with the archive data and having more creative en technical freedom, but still tailoring it to a specific target group.
 
 * Data review
+
 Together we took a look at the different data, data types and endpoints we could find.
 
 The URL's with endpoints:
@@ -78,6 +79,7 @@ The URL's with endpoints:
 🔗 Data by id: https://archive.framerframed.nl/api/node-by-id/e1906cf4-f53a-4811-a139-c242c5b73731
 
 * Set up code conventions and Git usage
+
 After our first code reviews we decided on some code conventions and methods and techniques to use during our project:
 
 ## 🤎 Code conventions
