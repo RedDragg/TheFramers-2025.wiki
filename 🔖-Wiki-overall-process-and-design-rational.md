@@ -166,16 +166,17 @@ After this meeting, we started contemplating if our concept suited the vision an
 
 ### What we did
 * Features and requirements
-* 
 
-#### MoSCoW Features
-**Must have**
+To continue working on our concept and prototype, we listed everything and features(that we could think of now) that needed to be build and assigned them amongst each other.
 
-**Should have**
-
-**Could have**
-
-**Won't have**
+* Abby
+*> 
+* Elton
+*>
+* Kim
+*>
+* Laurens
+*>
 
 ### Code review #2
 
@@ -188,3 +189,12 @@ After our code and design reviews, we received quite some feedback on our concep
 We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. While in fact, it is better to 
 
 The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual flow) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest.
+
+#### MoSCoW Features
+**Must have**
+
+**Should have**
+
+**Could have**
+
+**Won't have**
