@@ -5,18 +5,18 @@ Welcome to the TheFramers-2025 wiki! Follow along our process of creating a new 
 
 The team members of the project and their roles during.
 
-### [Abby de Best](https://github.com/abbydebest)
+#### [Abby de Best](https://github.com/abbydebest)
 * Front-end development
 * Code conventions agent
 
-### [Elton Irokromo]()
+#### [Elton Irokromo]()
 * Front-end development
 * Back-end development
 
-### [Kim van Zuilen]()
+#### [Kim van Zuilen]()
 * Front-end development
 
-### [Laurens Mudde]()
+#### [Laurens Mudde]()
 * Back-end development
 
 ## 🔧 Tools
