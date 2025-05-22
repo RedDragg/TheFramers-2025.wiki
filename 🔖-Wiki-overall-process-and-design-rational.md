@@ -8,6 +8,7 @@ The team members of the project and their roles during.
 #### [Abby de Best](https://github.com/abbydebest)
 * Front-end development
 * Code conventions agent
+* Note taker
 
 #### [Elton Irokromo]()
 * Front-end development
@@ -18,8 +19,54 @@ The team members of the project and their roles during.
 
 #### [Laurens Mudde]()
 * Back-end development
+* Data agent
 
-## 🔧 Tools
+## 🎞️ Week 1
+
+### Debrief
+Mon 12th May
+During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
+
+A debrief of the assignment options and their requirements:
+
+### Code review #1
+During our code reviews we mainly presented the different assignment options and our thoughts on them. But we also discussed tools, techniques and ways to work together efficiently and well structured.
+
+To our individual code reviews #1:
+🤠 Abby
+Elton
+Kim
+Laurens
+
+### Design review #1
+To our individual design reviews #1:
+🤠 Abby
+Elton
+Kim
+Laurens
+
+### What we did
+* Debrief assignment
+To start, we went through the two different project options as a group. We initially decided to develop the first assignment, but after further reviewing this option with our lecturers and thoroughly discussing it ourself, we decided it wasn't suitable as a master thesis for web & development. 
+
+The first assignments requirements with the shortcomings and our considerations and thoughts:
+* Wordpress (pro: heavily used within the work field for clients so convenient and useful to master
+con: hard to retreive data from and extra work
+con: have to use plugins for things that are much better to use native code and build in functionalities for(such as screenreaders), makes the prototype dependent on the lifetime and functionality of a plugin
+con: have not worked with before, takes time to learn
+con: whole minor was about custom code from scratch and making dynamic websites
+
+The only way to make it suitable for our master thesis was to reframe it into a website mirror with an experience tailored to a specific target group, so focused on human interaction design. All together we decided to take on the second, because we liked the idea of working with the archive data and having more creative en technical freedom, but still tailoring it to a specific target group.
+
+* Data review
+Together we took a look at the different data, data types and endpoints we could find.
+
+The URL's with endpoints:
+🔗 Everything from 2024: https://archive.framerframed.nl/api/get-by-year/2024/0/143
+🔗 Data by id: https://archive.framerframed.nl/api/node-by-id/e1906cf4-f53a-4811-a139-c242c5b73731
+
+* Set up code conventions and Git usage
+After our first code reviews we decided on some code conventions and methods and techniques to use during our project:
 
 ## 🤎 Code conventions
 ### HTML
@@ -54,45 +101,47 @@ The team members of the project and their roles during.
 * Use Tiny Http and Node
 
 ### GitHub
-* Use feature branches
+* Use page and feature branches
 * Commit and push messages with description of what code and functions changed 
+* Use pull(merge) requests to review each others code before merging branches
 * Use the issues board, with labels and types(feature, bug, priority)
 * Use the project board, with labels and types
 * Write read me in English
 
-## 🎞️ Week 1
+## 🔧 Tools
+Editor: VsCode
+Templating framework: Liquid.JS
+Node
+Design: Figma
 
-### Debrief
-Mon 12th May
-During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
-
-A debrief of the options in a couple of sentences:
-
-### Code review #1
-During our code reviews we 
-
-### Design review #1
-
-### What we did
-* Debrief assignment
-* Data review
-* Set up code conventions and Git usage
 * Target group
-* Concepts
-* Research
-* Decide concept
+To decide our target group, we choose between users with a visual- or mobile impairment or a cognitive disorder. Hence, we all recently designed for users with a visual or mobile impairment, we choose a new target group for us, with a cognitive disorder. Also, it is a frequently occurring disability, that is also much overlooked in webdesign and development and looking at the current Framer Framed website, with an overload of information and unusual navigation, a suitable target group. 
 
-The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual...) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest.
+* Concepts
+We then started on generating concepts for the website tailored to the target group. Everyone choose two or three specific cognitive disorders to do research on and design concepts for.
+
+* Research
+To our individual research:
+🤠 Abby: 
+Elton: 
+Kim: 
+Laurens:
+
+* Decide concept
+After pitching our concepts to each other, we decided to go with Kim's concepts, first the archive folder concept and the blueprint maps as a second concept. This because, we liked the realistic and logical way of navigating in both concepts. Which we though would be clear for our target group, who prefer predictiveness.
 
 ## 👩🏼‍💻 Week 2
 ### Data 
 Mon 19th May
 
-### Code review #2
-### Design review #2
+During our second meet up with Framer Framed we briefly pitched our research and concepts. We received the question/feedback of how this specific concept would help our target group more then the current website. 
+During the rest of the meeting we discussed how we could get access to the archive data and what we need(endpoints) in order to use the data in the website.
+
+After this meeting, we started contemplating if our concept suited the vision and expectations of our client. While discussing and working together on what endpoints and data we needed form Framer Framed, together with the other team, we proceeded to develop our archive folders concept. 
 
 ### What we did
-* Features
+* Features and requirements
+* 
 
 #### MoSCoW Features
 *Must have*
@@ -100,7 +149,13 @@ Mon 19th May
 *Could have*
 *Won't have*
 
+### Code review #2
+
+### Design review #2
+
+
 New concept
 After our code and design reviews, we received quite some feedback on our concept and point of view on the project. We were still struggling with how to display the immense amount of data in a logical, information structured way. 
 We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. While in fact, it is better to 
 
+The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual flow) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest.
