@@ -170,21 +170,53 @@ After this meeting, we started contemplating if our concept suited the vision an
 To continue working on our concept and prototype, we listed everything and features(that we could think of now) that needed to be build and assigned them amongst each other.
 
 * Abby
-  * WCAG
+  * General styling(with Kim)
+  * UI elements(with Kim)
+  * Detail page
+  * View without images
+  * WCAG requirements
+  * Progressive enhancement
+  * Dark & light mode
 * Elton
-  * test
+  * Code home page folders
+  * Relations & connections
+  * Progressive enhancement
 * Kim
-  * test
+  * 
+  * Loading/error state of drawer opening
+  * General styling(with Abby)
+  * UI elements(with Abby)
+  * Transitions(view transitions)
 * Laurens
-  * test
+  * Access to API
+  * Look at relations & connections(+ maybe conceptualise/sketch for this)
+  * Find testers
+  * ENG & NL
 
 ### Code review #2
+To our individual code reviews #2:
+
+🤠 Abby
+
+Elton
+
+Kim
+
+Laurens
 
 ### Design review #2
+To our individual design reviews #2:
+
+🤠 Abby
+
+Elton
+
+Kim
+
+Laurens
 
 
-New concept
-
+### New concept
 After our code and design reviews, we received quite some feedback on our concept and point of view on the project. We were still struggling with how to display the immense amount of data in a logical, information structured way. 
 We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. While in fact, it is better to 
 
@@ -221,3 +253,11 @@ What we'll show and deliver in week 4:
 **Could have**
 
 **Won't have**
+
+### Build the homepage
+### Data and endpoints
+### Filters
+### Test plan preps
+
+# ❤️‍🔥 Week 4
+# 🪩 Week 5
