@@ -1,8 +1,49 @@
 # 👩🏼‍💻 Week 1
 
-_Ma 11th of May - Fri 16th of May_
+_Mon 11th of May - Fri 16th of May_
+
+### 👩🏼‍💻 Code review #1
+_With Cyd_
+
+* Set up code conventions
+* What goes into a read me
+    * Screenshot of the project/end result
+    * Getting started: Installation and usage
+    * Credits/team members met link to GitHub
+    * Introduction
+    * Tools
+    * Code conventions
+* What agreements are you going to make as a team?
+* What tools and methods are you going to use?
+
+Key takeaways and what I started on after
+Set up code conventions with our team
+
+
+### 🤎 Design review #1
+_With Sanne_
+
+* What is the goal of the assignment?
+* Went over the weekly nerd of the day before
+* Discussed our learning objectives
 
 # 🫶🏼 Week 2
+### 👩🏼‍💻 Code review #2
+_With Victor_
+
+On how to create a function to only see images when the internet/connection is okay. So the user can choose what to see and what data to download/is fetched.
+<br>
+My general CSS
+
+### 🤎 Design review #2
+_With Vassilis_
+
+During the second design review I presented our concept and our struggles with the data and information architecture, and our struggle with the question: ‘How is this concept more accessible than the current one?’.
+
+* Start from a way of filtering the data and build your tailored concept around this more logical way of viewing and going through the data
+    * For example by artist
+* Archive folder drawer is a cool idea, that gives a nice overview of the data
+* Folders are the main thing now, not the art
 
 # 🍸 Week 3
 
