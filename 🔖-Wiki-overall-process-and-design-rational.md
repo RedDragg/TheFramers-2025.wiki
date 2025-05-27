@@ -190,7 +190,30 @@ We realised that our initial idea, of making a website with archive folders and 
 
 The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual flow) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest.
 
-#### MoSCoW Features
+
+
+# 🎀 Week 3
+### Stand-up Cyd
+
+### Final combined concept
+
+### FRAMER FRAMED Wireframes
+Mon 26th May
+
+During this meeting we talked through our general process and how we shifted our point of view to better the information architecture, then showed our combined and final concept in me-fi wireframes. 
+
+We then received some feedback and questions and the main takeaway was that they're excited about the concept and that they are looking forward to seeing the hi-fi(coded) prototype with everything in action.
+
+What we'll show and deliver in week 4:
+• Complete me-fi wireframes with functions and whole flow
+• Test results and what worked and did not work in our design based on that
+• Most important/main features in coded prototype
+• Experiments and other remaining options in me-fi Figma prototype
+
+### Me-fi wireframes
+### Hi-fi wireframes start
+
+#### MoSCoW Pages, features, functions and requirements
 **Must have**
 
 **Should have**
