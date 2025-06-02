@@ -12,7 +12,6 @@ The team members of the project and their roles during.
 
 #### [Elton Irokromo]()
 * Front-end development
-* Back-end development
 
 #### [Kim van Zuilen]()
 * Front-end development
@@ -86,7 +85,7 @@ After our first code reviews we decided on some code conventions and methods and
 ### HTML
 * Semantic HTML code
 * The rule of least power
-* Use Liquid
+* Use framework Liquid
 
 ### CSS
 * The rule of least power
@@ -105,12 +104,12 @@ After our first code reviews we decided on some code conventions and methods and
 * Class and id names in English
 * Use clamp() if possible and @media-queries
 * Use tabs for spacing from baseline
-* /* 🔗 SOURCE: link gebruiken voor sources
+* /* 🔗 SOURCE: Using icon voor links/sources
 
 ### JS
 * Use CamelCase 
 * Use arrow function
-* JS functie in twee regels uitleggen wat het doet ENG
+* JS function written in two lines, describing the function
 * Use consoleLog() with every function
 * Use Tiny Http and Node
 
@@ -120,10 +119,10 @@ After our first code reviews we decided on some code conventions and methods and
 * Use pull(merge) requests to review each others code before merging branches
 * Use the issues board, with labels and types(feature, bug, priority)
 * Use the project board, with labels and types
-* Write read me in English
+* Write ReadMe in English
 
 ## 🔧 Tools
-Editor: VsCode
+Editor: Visual Studio Code
 
 Templating framework: Liquid.JS
 
@@ -182,11 +181,12 @@ To continue working on our concept and prototype, we listed everything and featu
   * Relations & connections
   * Progressive enhancement
 * Kim
-  * 
   * Loading/error state of drawer opening
+  * Home page (overview of the content)
   * General styling(with Abby)
   * UI elements(with Abby)
-  * Transitions(view transitions)
+  * Transitions/(micro)animations (view transitions - agreement with Cyd)
+
 * Laurens
   * Access to API
   * Look at relations & connections(+ maybe conceptualise/sketch for this)
