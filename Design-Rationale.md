@@ -1,1 +1,11 @@
-Design Rationale
+### 🎀 Debriefing
+
+
+
+
+### Problem definition
+### Solution
+### ✨ Design
+
+
+
