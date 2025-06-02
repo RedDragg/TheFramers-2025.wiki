@@ -34,24 +34,24 @@ During our code reviews we mainly presented the different assignment options and
 
 To our individual code reviews #1:
 
-🤠 Abby
+🤠 Abby:
 
-Elton
+Elton:
 
-Kim
+✨ Kim:
 
-Laurens
+Laurens:
 
 ### Design review #1
 To our individual design reviews #1:
 
-🤠 Abby
+🤠 Abby:
 
-Elton
+Elton:
 
-Kim
+✨ Kim:
 
-Laurens
+Laurens:
 
 ### What we did
 * Debrief assignment
@@ -146,7 +146,7 @@ To our individual research:
 
 Elton: 
 
-Kim: 
+✨ Kim: 
 
 Laurens:
 
@@ -196,24 +196,24 @@ To continue working on our concept and prototype, we listed everything and featu
 ### Code review #2
 To our individual code reviews #2:
 
-🤠 Abby
+🤠 Abby:
 
-Elton
+Elton:
 
-Kim
+✨ Kim:
 
-Laurens
+Laurens:
 
 ### Design review #2
 To our individual design reviews #2:
 
-🤠 Abby
+🤠 Abby:
 
-Elton
+Elton:
 
-Kim
+✨ Kim:
 
-Laurens
+Laurens:
 
 
 ### New concept
@@ -269,23 +269,23 @@ During this meeting we talked about the process that we have made within the wee
 ### Code review #4
 To our individual code reviews #4:
 
-🤠 Abby
+🤠 Abby:
 
-Elton
+Elton:
 
-Kim
+✨ Kim:
 
-Laurens
+Laurens:
 
 ### Design review #4
 To our individual design reviews #4:
 
-🤠 Abby
+🤠 Abby:
 
-Elton
+Elton:
 
-Kim
+✨ Kim:
 
-Laurens
+Laurens:
 
 # 🪩 Week 5
