@@ -260,4 +260,8 @@ What we'll show and deliver in week 4:
 ### Test plan preps
 
 # ❤️‍🔥 Week 4
+Mon 2th June
+
+During this meeting we talked about the process that we have made within the week(3). We've worked on finishing the Me-wireframes, the results of the testing, as well as the first coded web pages. The feedback on the wireframes was positive. There were some points on the use of icons and leaving away small images, which was totally understandable. Also the tip of making a animation on the logo was a pretty good idea that Abby will work out! Further along the meeting, we talked about our learning goals and that it's important to not forget what your goals were. 
+
 # 🪩 Week 5
