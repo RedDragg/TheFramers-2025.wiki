@@ -3,9 +3,3 @@
 
 
 
-### Problem definition
-### Solution
-### ✨ Design
-
-
-
