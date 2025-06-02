@@ -15,6 +15,7 @@ The team members of the project and their roles during.
 
 #### [Kim van Zuilen]()
 * Front-end development
+* Note taker 2
 
 #### [Laurens Mudde]()
 * Back-end development
