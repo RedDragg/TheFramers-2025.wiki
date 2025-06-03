@@ -12,6 +12,7 @@ The team members of the project and their roles during.
 
 #### [Elton Irokromo]()
 * Front-end development
+* Crazy code inventor
 
 #### [Kim van Zuilen](https://github.com/kimvz19)
 * Front-end development
