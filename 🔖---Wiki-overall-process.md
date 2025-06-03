@@ -15,7 +15,7 @@ The team members of the project and their roles during.
 
 #### [Kim van Zuilen](https://github.com/kimvz19)
 * Front-end development
-* Note taker 2
+* Figma / proces queen
 
 #### [Laurens Mudde]()
 * Back-end development
