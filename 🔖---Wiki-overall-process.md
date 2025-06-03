@@ -178,6 +178,7 @@ To continue working on our concept and prototype, we listed everything and featu
   * WCAG requirements
   * Progressive enhancement
   * Dark & light mode
+
 * Elton
   * Code home page folders
   * Relations & connections
@@ -266,7 +267,12 @@ Mon 2th June
 
 During this meeting we've talked about the process that we made within the week. We've worked on finishing the Me-wireframes, the results of the testing, as well as the first coded web pages. The feedback on the wireframes was positive. There were some points on the use of icons and leaving away small images, which was totally understandable. Also the tip of making a animation on the logo was a pretty good idea that Abby will work out! Further along the meeting, we talked about our learning goals and that it's important to not forget what your goals were. 
 
-
+Tue 3th June
+Questions for Cas:
+ * Guidelines house style Framer framed?
+ * Making a appointment for next thursday, Final product presentation
+ * Static pages linking or new styling?
+ * Monday 9th June, free or the last appointment before the deadline
 
 ### Code review #4
 To our individual code reviews #4:
