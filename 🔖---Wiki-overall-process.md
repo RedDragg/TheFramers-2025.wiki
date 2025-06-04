@@ -48,15 +48,13 @@ A new way of disclosing the data from the archive database for a specific target
 * Who are the target group? The usual users?
 * Would you like the website to be just accessible as in usable, like the WCAG guide requires, or do you want the website to be accessible as in fun and an experience similar to a what an 'average' user experiences?
 * What is the purpose of the website?
-* Are there design guidelines we have to 
+* Are there design guidelines we have to follow?
 * Do you have examples of existing products that resemble with your desired outcome?
+
 * Can you send us the presentation?
 * On which they would you like to meet every week for the progress of the project?
 * How should we contact you when we have questions?
-
 </details>
-
-
 
 <br>
 
@@ -64,7 +62,7 @@ A new way of disclosing the data from the archive database for a specific target
 
 During our code reviews we mainly presented the different assignment options and our thoughts on them. But we also discussed tools, techniques and ways to work together efficiently and well structured.
 
-#### To our individual code reviews #1:
+#### To our individual code reviews #1
 
 🤠 Abby:
 
@@ -80,7 +78,7 @@ During our code reviews we mainly presented the different assignment options and
 
 During our first design review we mainly discussed the objective of the assignment and our learning objectives.
 
-#### To our individual design reviews #1:
+#### To our individual design reviews #1
 
 🤠 Abby: 
 
@@ -98,15 +96,18 @@ During our first design review we mainly discussed the objective of the assignme
 To start, we went through the two different project options as a group. We initially decided to develop the first assignment, but after further reviewing this option with our lecturers and thoroughly discussing it ourself, we decided it wasn't suitable as a master thesis for web & development. 
 
 The first assignments requirements with the shortcomings and our considerations and thoughts:
-* Wordpress (pro: heavily used within the work field for clients so convenient and useful to master
-con: hard to retreive data from and extra work
-con: have to use plugins for things that are much better to use native code and build in functionalities for(such as screenreaders), makes the prototype dependent on the lifetime and functionality of a plugin
-con: have not worked with before, takes time to learn
-con: whole minor was about custom code from scratch and making dynamic websites
+1. Wordpress mirror
+* pro: heavily used within the work field for clients so convenient and useful to master
+* con: hard to retrieve data from and extra work
+* con: have to use plugins for things that are much better to use native code and build in functionalities for(such as screenreaders), makes the prototype dependent on the lifetime and functionality of a plugin
+* con: have not worked with before, takes time to learn
+* con: whole minor was about custom code from scratch and making dynamic websites
 
-The only way to make it suitable for our master thesis was to reframe it into a website mirror with an experience tailored to a specific target group, so focused on human interaction design. All together we decided to take on the second, because we liked the idea of working with the archive data and having more creative en technical freedom, but still tailoring it to a specific target group.
+The only way to make it suitable for our master thesis was to reframe it into a website mirror with an experience tailored to a specific target group, so focused on human interaction design. All together we decided to take on the second, because we liked the idea of working with the archive data and having more creative en technical freedom, but still tailoring it to a specific target group and focusing on accessibility. Also, because reframing the first assignment would make the workload just about as much as the second one.
 
-* Data review
+<br>
+
+### Data review
 
 Together we took a look at the different data, data types and endpoints we could find.
 
@@ -116,7 +117,9 @@ The URL's with endpoints:
 
 🔗 Data by id: https://archive.framerframed.nl/api/node-by-id/e1906cf4-f53a-4811-a139-c242c5b73731
 
-* Set up code conventions and Git usage
+<br>
+
+### Set up code conventions and Git usage
 
 After our first code reviews we decided on some code conventions and methods and techniques to use during our project:
 
@@ -160,7 +163,7 @@ After our first code reviews we decided on some code conventions and methods and
 * Use the project board, with labels and types
 * Write ReadMe in English
 
-## 🔧 Tools
+### 🔧 Tools
 Editor: Visual Studio Code
 
 Templating framework: Liquid.JS
@@ -169,45 +172,53 @@ Node
 
 Design: Figma
 
-* Target group
+<br>
+
+### Target group
 
 To decide our target group, we choose between users with a visual- or mobile impairment or a cognitive disorder. Hence, we all recently designed for users with a visual or mobile impairment, we choose a new target group for us, with a cognitive disorder. Also, it is a frequently occurring disability, that is also much overlooked in webdesign and development and looking at the current Framer Framed website, with an overload of information and unusual navigation, a suitable target group. 
 
-* Concepts
+<br>
+
+### Concepts
 
 We then started on generating concepts for the website tailored to the target group. Everyone choose two or three specific cognitive disorders to do research on and design concepts for.
 
-* Research
+<br>
 
-To our individual research:
+### Research
+
+**To our individual research**
 
 🤠 Abby: 
 
-Elton: 
+👀 Elton: 
 
 ✨ Kim: 
 
-Laurens:
+🕹️ Laurens:
 
-* Decide concept
+<br>
 
-After pitching our concepts to each other, we decided to go with Kim's concepts, first the archive folder concept and the blueprint maps as a second concept. This because, we liked the realistic and logical way of navigating in both concepts. Which we though would be clear for our target group, who prefer predictiveness.
+### Decide concept
+
+After pitching our concepts to each other, we decided to go with Kim's concepts, first the archive folder concept and the blueprint maps as a second concept. This because, we liked the realistic and logical way of navigating in both concepts. Which we though would be clear for our target group, whom prefer predictiveness.
 
 ## 👩🏼‍💻 Week 2
 ### FRAMER FRAMED Data 
-Mon 19th May
+_Mon 19th May_
 
 During our second meet up with Framer Framed we briefly pitched our research and concepts. We received the question/feedback of how this specific concept would help our target group more then the current website. 
 During the rest of the meeting we discussed how we could get access to the archive data and what we need(endpoints) in order to use the data in the website.
 
 After this meeting, we started contemplating if our concept suited the vision and expectations of our client. While discussing and working together on what endpoints and data we needed form Framer Framed, together with the other team, we proceeded to develop our archive folders concept. 
 
-### What we did
-* Features and requirements
+## What we did
+### Features and requirements
 
 To continue working on our concept and prototype, we listed everything and features(that we could think of now) that needed to be build and assigned them amongst each other.
 
-* Abby
+* ** Abby**
   * General styling(with Kim)
   * UI elements(with Kim)
   * Detail page
@@ -216,56 +227,60 @@ To continue working on our concept and prototype, we listed everything and featu
   * Progressive enhancement
   * Dark & light mode
 
-* Elton
+* **Elton**
   * Code home page folders
   * Relations & connections
   * Progressive enhancement
-* Kim
+
+* **Kim**
   * Loading/error state of drawer opening
   * Home page (overview of the content)
   * General styling(with Abby)
   * UI elements(with Abby)
   * Transitions/(micro)animations (view transitions - agreement with Cyd)
 
-* Laurens
+* **Laurens**
   * Access to API
   * Look at relations & connections(+ maybe conceptualise/sketch for this)
   * Find testers
   * ENG & NL
 
 ### Code review #2
-To our individual code reviews #2:
+**To our individual code reviews #2**
 
 🤠 Abby:
 
-Elton:
+👀 Elton:
 
 ✨ Kim:
 
-Laurens:
+🕹️ Laurens:
+
+<br>
 
 ### Design review #2
-To our individual design reviews #2:
+**To our individual design reviews #2**
 
 🤠 Abby:
 
-Elton:
+👀 Elton:
 
 ✨ Kim:
 
-Laurens:
+🕹️ Laurens:
 
+<br>
 
 ### New concept
 After our code and design reviews, we received quite some feedback on our concept and point of view on the project. We were still struggling with how to display the immense amount of data in a logical, information structured way. 
-We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. While in fact, it is better to 
+We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. 
+While in fact, it is better to review the data and information architecture first and design a concept based on that.
 
-The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual flow) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest.
-
-
+The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual flow) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest. Based on all of these insights we decided to keep the general concept the same, but divide the data into categories for better information architecture and less information overload.
 
 # 🎀 Week 3
 ### Stand-up Cyd
+
 
 ### Final combined concept
 
@@ -283,7 +298,6 @@ What we'll show and deliver in week 4:
 • Experiments and other remaining options in me-fi Figma prototype
 
 ### Me-fi wireframes
-### Hi-fi wireframes start
 
 #### MoSCoW Pages, features, functions and requirements
 **Must have**
@@ -300,7 +314,7 @@ What we'll show and deliver in week 4:
 ### Test plan preps
 
 # ❤️‍🔥 Week 4
-Mon 2th June
+_Mon 2th June_
 
 During this meeting we've talked about the process that we made within the week. We've worked on finishing the Me-wireframes, the results of the testing, as well as the first coded web pages. The feedback on the wireframes was positive. There were some points on the use of icons and leaving away small images, which was totally understandable. Also the tip of making a animation on the logo was a pretty good idea that Abby will work out! Further along the meeting, we talked about our learning goals and that it's important to not forget what your goals were. 
 
@@ -312,27 +326,31 @@ Questions for Cas:
  * Static pages linking or new styling?
  * Monday 9th June, free or the last appointment before the deadline
 
+<br>
+
 ### Code review #4
-To our individual code reviews #4:
+To our individual code reviews #4
 
 🤠 Abby:
 
-Elton:
+👀 Elton:
 
 ✨ Kim:
 
-Laurens:
+🕹️ Laurens:
+
+<br>
 
 ### Design review #4
-To our individual design reviews #4:
+To our individual design reviews #4
 
 🤠 Abby:
 
-Elton:
+👀 Elton:
 
 ✨ Kim:
 
-Laurens:
+🕹️ Laurens:
 
 # 🪩 Week 5
 Mon 9th June
