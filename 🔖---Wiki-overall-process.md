@@ -30,8 +30,10 @@ _Mon 12th May_
 During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
 
 #### A debrief of the assignment options and their requirements:
-1. Wordpress mirror
+<details>
+<summary>1. Wordpress mirror</summary>
 A mirror website of the current wordpress website tailored to a specific target group. Using wordpress plugins and achieving all WCAG requirements.
+</details>
 
 2. Archive database
 A new way of disclosing the data from the archive database for a specific target group. Using the archive database API and achieving all WCAG requirements.
