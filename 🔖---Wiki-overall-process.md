@@ -31,7 +31,7 @@ During our first appointment with the client we went though the debrief of the a
 
 A debrief of the assignment options and their requirements:
 
-<br>
+</br>
 ### Code review #1
 During our code reviews we mainly presented the different assignment options and our thoughts on them. But we also discussed tools, techniques and ways to work together efficiently and well structured.
 
@@ -45,7 +45,7 @@ Elton:
 
 Laurens:
 
-<br>
+</br>
 ### Design review #1
 #### To our individual design reviews #1:
 
