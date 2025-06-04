@@ -30,6 +30,13 @@ _Mon 12th May_
 During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
 
 #### A debrief of the assignment options and their requirements:
+1. Wordpress mirror
+
+A mirror website of the current wordpress website tailored to a specific target group. Using wordpress plugins and achieving all WCAG requirements.
+
+2. Archive database
+
+A new way of disclosing the data from the archive database for a specific target group. Using the archive database API and achieving all WCAG requirements.
 
 <br>
 
@@ -41,24 +48,29 @@ During our code reviews we mainly presented the different assignment options and
 
 🤠 Abby:
 
-Elton:
+👀 Elton:
 
 ✨ Kim:
 
-Laurens:
+🕹️ Laurens:
 
 <br>
 
 ### Design review #1
+
+During our first design review we mainly discussed the objective of the assignment and our learning objectives.
+
 #### To our individual design reviews #1:
 
 🤠 Abby: 
 
-Elton:
+👀 Elton:
 
 ✨ Kim:
 
-Laurens:
+🕹️ Laurens:
+
+<br>
 
 ## What we did
 ### Debrief assignment
