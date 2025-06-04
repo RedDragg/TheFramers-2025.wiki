@@ -40,6 +40,24 @@ A mirror website of the current wordpress website tailored to a specific target 
 A new way of disclosing the data from the archive database for a specific target group. Using the archive database API and achieving all WCAG requirements.
 </details>
 
+<details>
+<summary>#### The questions we asked</summary>
+* Introduce ourself
+* Do we have to use WordPress or can we use GitHub for our coding?
+* How and when will we receive access to the database?
+* Who are the target group? The usual users?
+* Would you like the website to be just accessible as in usable, like the WCAG guide requires, or do you want the website to be accessible as in fun and an experience similar to a what an 'average' user experiences?
+* What is the purpose of the website?
+* Are there design guidelines we have to 
+* Do you have examples of existing products that resemble with your desired outcome?
+* Can you send us the presentation?
+* On which they would you like to meet every week for the progress of the project?
+* How should we contact you when we have questions?
+
+</details>
+
+
+
 <br>
 
 ### Code review #1
