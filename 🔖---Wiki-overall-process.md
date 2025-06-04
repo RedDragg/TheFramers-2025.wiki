@@ -25,16 +25,17 @@ The team members of the project and their roles during.
 ## 🎞️ Week 1
 
 ### FRAMER FRAMED Debrief
-Mon 12th May
+_Mon 12th May_
 
 During our first appointment with the client we went though the debrief of the assignment and asked our questions. We were presented with two assignment options. 
 
 A debrief of the assignment options and their requirements:
 
+<br>
 ### Code review #1
 During our code reviews we mainly presented the different assignment options and our thoughts on them. But we also discussed tools, techniques and ways to work together efficiently and well structured.
 
-To our individual code reviews #1:
+#### To our individual code reviews #1:
 
 🤠 Abby:
 
@@ -44,10 +45,11 @@ Elton:
 
 Laurens:
 
+<br>
 ### Design review #1
-To our individual design reviews #1:
+#### To our individual design reviews #1:
 
-🤠 Abby:
+🤠 Abby: 
 
 Elton:
 
@@ -55,8 +57,8 @@ Elton:
 
 Laurens:
 
-### What we did
-* Debrief assignment
+## What we did
+### Debrief assignment
 
 To start, we went through the two different project options as a group. We initially decided to develop the first assignment, but after further reviewing this option with our lecturers and thoroughly discussing it ourself, we decided it wasn't suitable as a master thesis for web & development. 
 
