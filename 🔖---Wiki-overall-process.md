@@ -35,8 +35,10 @@ During our first appointment with the client we went though the debrief of the a
 A mirror website of the current wordpress website tailored to a specific target group. Using wordpress plugins and achieving all WCAG requirements.
 </details>
 
-2. Archive database
+<details>
+<summary>2. Archive database</summary>
 A new way of disclosing the data from the archive database for a specific target group. Using the archive database API and achieving all WCAG requirements.
+</details>
 
 <br>
 
