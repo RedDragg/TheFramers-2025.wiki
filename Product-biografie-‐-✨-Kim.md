@@ -91,11 +91,12 @@ Tijdens het gesprek bij Sanne moest ik mijn opdracht uitleggen. Het is belangrij
 ## 👩🏻‍💻 Week 2
 
 ## Techniek 2
-_20 mei 2025 met Cyd_
+_21 mei 2025 met Cyd_
 
-toevoegen
+De eerste week is niet soepel verlopen. De opdracht is erg onduidelijk, er is nog geen API met ons gedeeld en er is nog geen specifiek ontwerp/idee. Vorige week hebben wij als groep allemaal een concept uitgewerkt, uiteindelijk zijn er 2 concepten gekozen die ik had bedacht. We waren er al snel over eens dat we mapjes voor archives goed vonden passen en dit willen wij gaan uitwerken. 
+
 <br>
-Cyd heeft meerdere punten uitgelegd:
+Tijdens de meeting met Cyd heb ik voorgelegd wat ik wil de maken 
 <br>
 <ul>
 <li> Toevoegen </li>
@@ -103,7 +104,7 @@ Cyd heeft meerdere punten uitgelegd:
 
 
 ## Design 2
-_ mei 2025 met Sanne_
+_ 22 mei 2025 met Sanne_
 
 toevoegen
 <br>
@@ -118,37 +119,11 @@ Wat er met Sanne is besproken:
 
 ## 👩🏻‍💻 Week 3
 
-## Techniek 3
-_ mei 2025 met Cyd_
-
-toevoegen
-<br>
-Cyd heeft meerdere punten uitgelegd:
-<br>
-<ul>
-<li> Toevoegen </li>
-</ul>
-
-
-## Design 3
-_ mei 2025 met Sanne_
-
-toevoegen
-<br>
-Wat er met Sanne is besproken:
-<br>
-<ul>
-<li> Toevoegen </li>
-</ul>
-
-
-<br>
-<br>
 
 ## 👩🏻‍💻 Week 4
 
 ## Techniek 4
-_ mei 2025 met Cyd_
+_ 3 juni 2025 met Cyd_
 
 toevoegen
 <br>
@@ -160,7 +135,7 @@ Cyd heeft meerdere punten uitgelegd:
 
 
 ## Design 4
-_ mei 2025 met Sanne_
+_ 3 juni 2025 met Sanne_
 
 toevoegen
 <br>
@@ -175,29 +150,3 @@ Wat er met Sanne is besproken:
 <br>
 
 ## 👩🏻‍💻 Week 5
-
-## Techniek 5
-_ mei 2025 met Cyd_
-
-toevoegen
-<br>
-Cyd heeft meerdere punten uitgelegd:
-<br>
-<ul>
-<li> Toevoegen </li>
-</ul>
-
-
-## Design 5
-_ mei 2025 met Sanne_
-
-toevoegen
-<br>
-Wat er met Sanne is besproken:
-<br>
-<ul>
-<li> Toevoegen </li>
-</ul>
-
-<br>
-<br>
