@@ -2,7 +2,6 @@
 
 ## Meeting 1 met opdrachtgever
 _13 mei 2025_
-<details>
 Opdrachtgever is Cas Bool,
 <br>
 Hij voerde het gesprek, heeft de 2 concepten uitgelegd. 
@@ -10,10 +9,10 @@ Hij voerde het gesprek, heeft de 2 concepten uitgelegd.
 Main goal van de 2 concepten is onderzoek doen naar een specifieke doelgroep en voor die doelgroep de website opnieuw bouwen, ook op basis van de 50 WCAG richtlijnen. Hij gaf aan dat de website nu voldeed aan 20/50. 
 <br>
 Het plan was eerst dat ieder groepje 1 opdracht moest kiezen, maar opdracht 1 is niet helemaal een meesterproef project, dus ieder groepje gaat opdracht 2 uitvoeren. 
-</details>
+
 
 ## Opdracht 2
-<details>
+
 Framer Framed Website voor Neurodivergente Doelgroep
 
 Voor deze opdracht richten wij ons op het herontwerpen (of het bedenken van een concept) van de website van **Framer Framed**, met specifieke aandacht voor de doelgroep: **mensen met cognitieve stoornissen**, in het bijzonder **neurodivergente personen met AD(H)D en autisme**.
@@ -56,7 +55,7 @@ bron: https://www.forbes.com/sites/jenniferpalumbo/2024/09/30/designing-a-more-n
 
 ## Techniek 1
 _14 mei 2025 met Cyd_
-<details>
+
 Voor het gesprek over Techniek is het belangrijk om je voor te bereiden, maar aangezien het het eerste gesprek is, ging het dit gesprek meer over wat er de volgende keer van ons word verwacht bij zo'n gesprek. 
 <br>
 Cyd heeft meerdere punten uitgelegd:
@@ -67,11 +66,11 @@ Cyd heeft meerdere punten uitgelegd:
 <li> Wat er in de README moet! </li>
 <li> Github projects </li>
 </ul>
-</details>
+
 
 ## Design 1
 _15 mei 2025 met Sanne_
-<details>
+
 Voor het design gesprek is het belangrijk dat je je proces goed kunt uitleggen met onderbouwing van proces foto's, je Figma bestandje enzv. 
 <br>
 Wat er met Sanne is besproken:
@@ -82,8 +81,6 @@ Wat er met Sanne is besproken:
 <li> Terugblik op de weekly nerd van de dag ervoor </li>
 </ul>
 
-</details>
-
 <br>
 <br>
 
@@ -91,7 +88,7 @@ Wat er met Sanne is besproken:
 
 ## Techniek 2
 _ mei 2025 met Cyd_
-<details>
+
 toevoegen
 <br>
 Cyd heeft meerdere punten uitgelegd:
@@ -99,11 +96,11 @@ Cyd heeft meerdere punten uitgelegd:
 <ul>
 <li> Toevoegen </li>
 </ul>
-</details>
+
 
 ## Design 2
 _ mei 2025 met Sanne_
-<details>
+
 toevoegen
 <br>
 Wat er met Sanne is besproken:
@@ -111,8 +108,6 @@ Wat er met Sanne is besproken:
 <ul>
 <li> Toevoegen </li>
 </ul>
-
-</details>
 
 <br>
 <br>
@@ -121,7 +116,7 @@ Wat er met Sanne is besproken:
 
 ## Techniek 3
 _ mei 2025 met Cyd_
-<details>
+
 toevoegen
 <br>
 Cyd heeft meerdere punten uitgelegd:
@@ -129,11 +124,11 @@ Cyd heeft meerdere punten uitgelegd:
 <ul>
 <li> Toevoegen </li>
 </ul>
-</details>
+
 
 ## Design 3
 _ mei 2025 met Sanne_
-<details>
+
 toevoegen
 <br>
 Wat er met Sanne is besproken:
@@ -142,7 +137,6 @@ Wat er met Sanne is besproken:
 <li> Toevoegen </li>
 </ul>
 
-</details>
 
 <br>
 <br>
@@ -151,7 +145,7 @@ Wat er met Sanne is besproken:
 
 ## Techniek 4
 _ mei 2025 met Cyd_
-<details>
+
 toevoegen
 <br>
 Cyd heeft meerdere punten uitgelegd:
@@ -159,11 +153,11 @@ Cyd heeft meerdere punten uitgelegd:
 <ul>
 <li> Toevoegen </li>
 </ul>
-</details>
+
 
 ## Design 4
 _ mei 2025 met Sanne_
-<details>
+
 toevoegen
 <br>
 Wat er met Sanne is besproken:
@@ -172,7 +166,6 @@ Wat er met Sanne is besproken:
 <li> Toevoegen </li>
 </ul>
 
-</details>
 
 <br>
 <br>
@@ -181,7 +174,7 @@ Wat er met Sanne is besproken:
 
 ## Techniek 5
 _ mei 2025 met Cyd_
-<details>
+
 toevoegen
 <br>
 Cyd heeft meerdere punten uitgelegd:
@@ -189,11 +182,11 @@ Cyd heeft meerdere punten uitgelegd:
 <ul>
 <li> Toevoegen </li>
 </ul>
-</details>
+
 
 ## Design 5
 _ mei 2025 met Sanne_
-<details>
+
 toevoegen
 <br>
 Wat er met Sanne is besproken:
@@ -201,8 +194,6 @@ Wat er met Sanne is besproken:
 <ul>
 <li> Toevoegen </li>
 </ul>
-
-</details>
 
 <br>
 <br>
