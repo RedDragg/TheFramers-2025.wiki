@@ -104,7 +104,7 @@ Tijdens de meeting met Cyd heb ik voorgelegd wat ik wil de maken
 
 
 ## Design 2
-_ 22 mei 2025 met Sanne_
+_22 mei 2025 met Sanne_
 
 toevoegen
 <br>
@@ -123,7 +123,7 @@ Wat er met Sanne is besproken:
 ## 👩🏻‍💻 Week 4
 
 ## Techniek 4
-_ 3 juni 2025 met Cyd_
+_3 juni 2025 met Cyd_
 
 toevoegen
 <br>
@@ -135,7 +135,7 @@ Cyd heeft meerdere punten uitgelegd:
 
 
 ## Design 4
-_ 3 juni 2025 met Sanne_
+_3 juni 2025 met Sanne_
 
 toevoegen
 <br>
