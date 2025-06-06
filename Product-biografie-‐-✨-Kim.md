@@ -66,6 +66,9 @@ Cyd heeft meerdere punten uitgelegd:
 <li> Wat er in de README moet! </li>
 <li> Github projects </li>
 </ul>
+<br>
+ 
+Na het gesprek met Cyd ben ik met mijn groepje haar punten gaan verwerken in onze checklist!
 
 
 ## Design 1
@@ -82,6 +85,7 @@ Wat er met Sanne is besproken:
 </ul>
 
 <br>
+Tijdens het gesprek bij Sanne moest ik mijn opdracht uitleggen. Het is belangrijk tijdens het gesprek dat je goed duidelijk maakt aan andere studenten wie de opdrachtgever is, de doelgroep en wat er precies van je word verwacht van de opdracht, in verband met hoeveel pagina's, welke functionaliteiten enzv.
 <br>
 
 ## 👩🏻‍💻 Week 2
