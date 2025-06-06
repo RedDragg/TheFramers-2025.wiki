@@ -91,7 +91,7 @@ Tijdens het gesprek bij Sanne moest ik mijn opdracht uitleggen. Het is belangrij
 ## 👩🏻‍💻 Week 2
 
 ## Techniek 2
-_ mei 2025 met Cyd_
+_20 mei 2025 met Cyd_
 
 toevoegen
 <br>
