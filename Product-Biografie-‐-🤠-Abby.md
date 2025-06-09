@@ -1,8 +1,6 @@
 # 👩🏼‍💻 Week 1
 _Mon 11th of May - Fri 16th of May_
 
-<br>
-
 ### 👩🏼‍💻 Code review #1
 _With Cyd_
 
@@ -19,8 +17,6 @@ During the first code review, there wasn't any code to get feedback on. Therefor
     * Code conventions
 * What agreements are you going to make as a team?
 * What tools and methods are you going to use?
-
-<br>
 
 #### Key takeaways and what I started on after:
 * Set up code conventions with our team
