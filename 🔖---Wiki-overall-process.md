@@ -42,6 +42,7 @@ A new way of disclosing the data from the archive database for a specific target
 
 <details>
 <summary>**The questions we asked**</summary>
+
 * Introduce ourself
 * Do we have to use WordPress or can we use GitHub for our coding?
 * How and when will we receive access to the database?
@@ -50,7 +51,6 @@ A new way of disclosing the data from the archive database for a specific target
 * What is the purpose of the website?
 * Are there design guidelines we have to follow?
 * Do you have examples of existing products that resemble with your desired outcome?
-
 * Can you send us the presentation?
 * On which they would you like to meet every week for the progress of the project?
 * How should we contact you when we have questions?
