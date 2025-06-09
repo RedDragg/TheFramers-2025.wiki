@@ -1,6 +1,8 @@
 # 👩🏼‍💻 Week 1
 _Mon 11th of May - Fri 16th of May_
 
+<br>
+
 ### 👩🏼‍💻 Code review #1
 _With Cyd_
 
@@ -25,19 +27,19 @@ During the first code review, there wasn't any code to get feedback on. Therefor
 * Made a general read me lay-out
 * Wrote a debrief of the assignment in the wiki
 
-
+<br>
 
 ### 🤎 Design review #1
 _With Sanne_
 
 Likewise with the first design review, there wasn't any design to get feedback on, therefore we discussed the assignment, our learning objectives and went over the weekly nerd of the day before.
 
-<br>
-
 #### Things we discussed:
 * What is the goal of the assignment?
 * Went over the weekly nerd of the day before
 * Discussed our learning objectives
+
+<br>
 
 # 🫶🏼 Week 2
 _Mon 18th of May - Fri 22th of May_
