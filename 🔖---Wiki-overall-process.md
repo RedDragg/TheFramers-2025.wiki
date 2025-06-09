@@ -41,7 +41,7 @@ A new way of disclosing the data from the archive database for a specific target
 </details>
 
 <details>
-<summary>**The questions we asked**</summary>
+<summary>The questions we asked</summary>
 
 * Introduce ourself
 * Do we have to use WordPress or can we use GitHub for our coding?
@@ -64,9 +64,9 @@ During our code reviews we mainly presented the different assignment options and
 
 #### To our individual code reviews #1
 
-🤠 Abby:
+🤠 Abby: <a href=""
 
-👀 Elton:
+👀 Elton: 
 
 ✨ Kim:
 
