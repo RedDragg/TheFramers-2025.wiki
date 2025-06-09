@@ -42,8 +42,22 @@ A new way of disclosing the data from the archive database for a specific target
 
 <details>
 <summary>**The questions we asked**</summary>
-* Introduce ourself
-* Do we have to use WordPress or can we use GitHub for our coding?
+<ul>
+<li>
+Introduce ourself
+</li>
+<li>
+Do we have to use WordPress or can we use GitHub for our coding?
+<li>
+<li>
+
+<li>
+<li>
+
+<li>
+</ul>
+
+
 * How and when will we receive access to the database?
 * Who are the target group? The usual users?
 * Would you like the website to be just accessible as in usable, like the WCAG guide requires, or do you want the website to be accessible as in fun and an experience similar to a what an 'average' user experiences?
