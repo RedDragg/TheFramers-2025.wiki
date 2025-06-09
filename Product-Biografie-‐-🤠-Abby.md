@@ -1,11 +1,13 @@
 # 👩🏼‍💻 Week 1
-
 _Mon 11th of May - Fri 16th of May_
 
 ### 👩🏼‍💻 Code review #1
 _With Cyd_
 
-* Set up code conventions
+During the first code review, there wasn't any code to get feedback on. Therefore, we discussed everything around code and GitHub that would be important during this project and during coding with a team in general.
+
+#### Things we discussed:
+* Set up code conventions and how
 * What goes into a read me
     * Screenshot of the project/end result
     * Getting started: Installation and usage
@@ -16,18 +18,32 @@ _With Cyd_
 * What agreements are you going to make as a team?
 * What tools and methods are you going to use?
 
-Key takeaways and what I started on after
-Set up code conventions with our team
+<br>
+
+#### Key takeaways and what I started on after:
+* Set up code conventions with our team
+* Made a general read me lay-out
+* Wrote a debrief of the assignment in the wiki
+
 
 
 ### 🤎 Design review #1
 _With Sanne_
 
+Likewise with the first design review, there wasn't any design to get feedback on, therefore we discussed the assignment, our learning objectives and went over the weekly nerd of the day before.
+
+<br>
+
+#### Things we discussed:
 * What is the goal of the assignment?
 * Went over the weekly nerd of the day before
 * Discussed our learning objectives
 
 # 🫶🏼 Week 2
+_Mon 18th of May - Fri 22th of May_
+
+<br>
+
 ### 👩🏼‍💻 Code review #2
 _With Victor_
 
