@@ -19,8 +19,8 @@ As a solution to this problem we created a prototype with the following function
 * A new more structured and organised way of viewing the Framer Framed content/data split in categories, but also with the option to see all the data to keep the natural browse and explore feel of the already existing archive Framer Framed website
 * So better information architecture of the huge amount of data, that reduces the information overload
 * Improved navigation with the use of breadcrumbs, this way the user know better where they are located within the website and doesn't feel like they are lost(which was the case before, on the archive Framer Framed website)
-* A alternative 'text first' view for users that prefer a super structured way of seeing the information
-* 
+* A alternative 'text/table first' view for users that prefer a super structured way of seeing the information
+* Relations to projects and events integrated as a 'second step' or secondary information 
 
 ## 👩🏽‍💻 Our code explained
 
