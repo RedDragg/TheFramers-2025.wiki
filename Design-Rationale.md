@@ -30,10 +30,11 @@ As a solution to this problem we created a prototype with the following function
 ## 👩🏽‍💻 Our code explained
 
 **home page - All Data**
+<br>
 This page consists of all the data in de Archive API. For each data is a card with the basic content : Img, Title & Category. The reason for this design is : minimalist, clean lay-out and all the important information is available. 
 
 **home page - All Category**
-
+<br>
 
 
 It was very important for the home page to have a good overview of the content, but in a simple and easy lay-out. 
