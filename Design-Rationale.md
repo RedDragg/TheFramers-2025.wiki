@@ -49,6 +49,10 @@ In total we have 10 categories. The categories consists of 6 images, not 1 not 2
 
 <img width="350" alt="Scherm­afbeelding 2025-06-13 om 00 02 55" src="https://github.com/user-attachments/assets/8e3b10c2-0f9c-43d7-857a-7d213b57ebe8" />
 
+<br>
+<br>
+<br>
+
 **home page - All Data**
 <br>
 This page consists of all the data in de Archive API. For each data is a card with the basic content : Img, Title & Category. The reason for this design is : minimalist, clean lay-out and all the important information is available. 
