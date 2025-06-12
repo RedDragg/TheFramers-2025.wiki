@@ -34,11 +34,14 @@ As a solution to this problem we created a prototype with the following function
 <br>
 This page consists of all the Categories in the Archive API. The reason for de default home page, was controlled by our test persons. They gave us feedback on why they preferred this lay-out more. It's because of the organization of the data in the categories!
 
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 02 19" src="https://github.com/user-attachments/assets/de07d93e-a250-48f1-89f8-1f979552b423" />
+
 
 **home page - All Data**
 <br>
 This page consists of all the data in de Archive API. For each data is a card with the basic content : Img, Title & Category. The reason for this design is : minimalist, clean lay-out and all the important information is available. 
 
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 01 46" src="https://github.com/user-attachments/assets/1365a210-b4bf-4986-a4f6-8ecae69061ec" />
 
 
 
