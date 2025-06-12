@@ -41,7 +41,10 @@ In total we have 10 categories
 
 <img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 02 19" src="https://github.com/user-attachments/assets/de07d93e-a250-48f1-89f8-1f979552b423" />
 
-<img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 02 55" src="https://github.com/user-attachments/assets/8e3b10c2-0f9c-43d7-857a-7d213b57ebe8" />
+<br>
+<br>
+
+<img width="350" alt="Scherm­afbeelding 2025-06-13 om 00 02 55" src="https://github.com/user-attachments/assets/8e3b10c2-0f9c-43d7-857a-7d213b57ebe8" />
 
 **home page - All Data**
 <br>
