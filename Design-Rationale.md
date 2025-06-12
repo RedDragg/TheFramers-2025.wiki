@@ -29,12 +29,12 @@ As a solution to this problem we created a prototype with the following function
 
 ## 👩🏽‍💻 Our code explained
 
-**home page - All Category**
+**Home page - All Category**
 (Default home page)
 <br>
 This page consists of all the Categories in the Archive API. The reason for de default home page, was controlled by our test persons. They gave us feedback on why they preferred this lay-out more. It's because of the organization of the data in the categories! Each category card consists of:  
-- the numbers of projects
-- the category : each category has a different color!
+- The numbers of projects
+- The category : each category has a different color!
 - 6 images
 
 In total we have 10 categories. The categories consists of 6 images, not 1 not 2 but 6, because of the variations in the works of art. We don't want to overload the users so 6 is the perfect amount. This was also giving as feedback from our test persons. If you click on a category, you will be linked to the _archive page_. 
@@ -53,7 +53,7 @@ In total we have 10 categories. The categories consists of 6 images, not 1 not 2
 <br>
 <br>
 
-**home page - All Data**
+**Home page - All Data**
 <br>
 This page consists of all the data in de Archive API. For each data is a card with the basic content : Img, Title & Category. The reason for this design is : minimalist, clean lay-out and all the important information is available. 
 
