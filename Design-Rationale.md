@@ -42,6 +42,9 @@ In total we have 10 categories. The categories consists of 6 images, not 1 not 2
 <img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 02 19" src="https://github.com/user-attachments/assets/de07d93e-a250-48f1-89f8-1f979552b423" />
 
 <br>
+
+<img width="400" alt="Scherm­afbeelding 2025-06-13 om 00 12 43" src="https://github.com/user-attachments/assets/70fdb5e1-f389-4f5e-93d2-22c4f086324e" />
+
 <br>
 
 <img width="350" alt="Scherm­afbeelding 2025-06-13 om 00 02 55" src="https://github.com/user-attachments/assets/8e3b10c2-0f9c-43d7-857a-7d213b57ebe8" />
