@@ -37,7 +37,7 @@ This page consists of all the Categories in the Archive API. The reason for de d
 - the category : each category has a different color!
 - 6 images
 
-In total we have 10 categories
+In total we have 10 categories. The categories consists of 6 images, not 1 not 2 but 6, because of the variations in the works of art. We don't want to overload the users so 6 is the perfect amount. This was also giving as feedback from our test persons. 
 
 <img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 02 19" src="https://github.com/user-attachments/assets/de07d93e-a250-48f1-89f8-1f979552b423" />
 
