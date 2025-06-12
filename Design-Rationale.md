@@ -16,8 +16,9 @@ This assignment resulted form the desire of Framer Framed to have an specificall
 ## ✨ Our solution
 As a solution to this problem we created a prototype with the following functions and solutions:
 * A prototype tailored specific to people with a cognitive disorder such as ADHD, ADD and autism
-* A new more structured and organised way of viewing the Framer Framed content/data in categories
-* So better information architecture of the huge amount of data, that reduces the information overload, but keeps the natural browse and explore feel of the already existing archive Framer Framed website
+* A new more structured and organised way of viewing the Framer Framed content/data split in categories, but also with the option to see all the data to keep the natural browse and explore feel of the already existing archive Framer Framed website
+* So better information architecture of the huge amount of data, that reduces the information overload
+* Improved navigation with the use of breadcrumbs, this way the user know better where they are located within the website and doesn't feel like they are lost(which was the case before, on the archive Framer Framed website)
 * 
 
 ## 👩🏽‍💻 Our code explained
