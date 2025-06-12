@@ -1,4 +1,4 @@
-### 🎀 Debriefing
+## 🎀 Debriefing
 
 The prototype that we've made is tailored for Framer Framed, a gallery located in the east-side of Amsterdam, that suits as a platform for contemporary art, visual culture, and critical theory and practice. 🔗: https://framerframed.nl/en/over-ons/
 
@@ -10,10 +10,17 @@ The assignment summarised:
   * Accessibility is a MUST! (WCAG guidelines, all 50)
   * Incorporate identity of Framer Framed
 
-### ✨ Solution
+## 🍘 Problemdefinition
+This assignment resulted form the desire of Framer Framed to have an specifically accessible website with a new way of displaying their data and connections. 
 
+## ✨ Our solution
+As a solution to this problem we created a prototype with the following functions and solutions:
+* A prototype tailored specific to people with a cognitive disorder such as ADHD, ADD and autism
+* A new more structured and organised way of viewing the Framer Framed content/data in categories
+* So better information architecture of the huge amount of data, that reduces the information overload, but keeps the natural browse and explore feel of the already existing archive Framer Framed website
+* 
 
-
+## 👩🏽‍💻 Our code explained
 
 
 
