@@ -32,11 +32,16 @@ As a solution to this problem we created a prototype with the following function
 **home page - All Category**
 (Default home page)
 <br>
-This page consists of all the Categories in the Archive API. The reason for de default home page, was controlled by our test persons. They gave us feedback on why they preferred this lay-out more. It's because of the organization of the data in the categories!
+This page consists of all the Categories in the Archive API. The reason for de default home page, was controlled by our test persons. They gave us feedback on why they preferred this lay-out more. It's because of the organization of the data in the categories! Each category card consists of:  
+- the numbers of projects
+- the category : each category has a different color!
+- 6 images
+
+In total we have 10 categories
 
 <img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 02 19" src="https://github.com/user-attachments/assets/de07d93e-a250-48f1-89f8-1f979552b423" />
 
-<img width="700" alt="Scherm­afbeelding 2025-06-13 om 00 02 55" src="https://github.com/user-attachments/assets/8e3b10c2-0f9c-43d7-857a-7d213b57ebe8" />
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 02 55" src="https://github.com/user-attachments/assets/8e3b10c2-0f9c-43d7-857a-7d213b57ebe8" />
 
 **home page - All Data**
 <br>
