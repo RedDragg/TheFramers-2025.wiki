@@ -31,6 +31,7 @@ As a solution to this problem we created a prototype with the following function
 
 **home page - All Category**
 (Default home page)
+<br>
 This page consists of all the Categories in the Archive API. The reason for de default home page, was controlled by our test persons. They gave us feedback on why they preferred this lay-out more. It's because of the organization of the data in the categories!
 
 
