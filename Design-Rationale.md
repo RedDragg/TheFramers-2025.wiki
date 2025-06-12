@@ -20,7 +20,8 @@ As a solution to this problem we created a prototype with the following function
 * So better information architecture of the huge amount of data, that reduces the information overload
 * Improved navigation with the use of breadcrumbs, this way the user know better where they are located within the website and doesn't feel like they are lost(which was the case before, on the archive Framer Framed website)
 * A alternative 'text/table first' view for users that prefer a super structured way of seeing the information
-* Relations to projects and events integrated as a 'second step' or secondary information 
+* Relations to projects and events integrated as a 'second step' or secondary information
+* Customisable preferences for users to adjust the text sizing and spacing
 
 ## 👩🏽‍💻 Our code explained
 
