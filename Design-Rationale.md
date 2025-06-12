@@ -27,6 +27,11 @@ As a solution to this problem we created a prototype with the following function
 * Relations to projects and events integrated as a 'second step' or secondary information
 * Customisable preferences for users to adjust the text sizing and spacing
 
+<img width="678" alt="Scherm­afbeelding 2025-06-13 om 00 40 49" src="https://github.com/user-attachments/assets/9b92ad21-5493-4f3f-9ada-c9f66406279f" />
+
+<img width="674" alt="Scherm­afbeelding 2025-06-13 om 00 40 59" src="https://github.com/user-attachments/assets/f85bafc1-d03b-49f8-995a-6ace27781df0" />
+
+
 ## 👩🏽‍💻 Our code explained
 
 **Home page - All Category**
