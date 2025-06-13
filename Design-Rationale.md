@@ -62,7 +62,8 @@ In total we have 10 categories. The categories consists of 6 images, not 1 not 2
 <br>
 This page consists of all the data in de Archive API. For each data is a card with the basic content : Img, Title & Category. The reason for this design is : minimalist, clean lay-out and all the important information is available. <br> It was very important for the home page to have a good overview of the content, but in a simple and easy lay-out. If you click on a card, you will be linked to the _detail page_. 
 <br>
-If you :hover over a card, the z-index will be 3 to give the user feedback on which card their selecting. 
+<br>
+If you :hover over a card, the z-index will be 3 to give the user feedback on which card their selecting. The card will be standing infront of the other cards.
 
 
 <img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 01 46" src="https://github.com/user-attachments/assets/1365a210-b4bf-4986-a4f6-8ecae69061ec" />
@@ -71,9 +72,41 @@ If you :hover over a card, the z-index will be 3 to give the user feedback on wh
 
 <img width="600" alt="Scherm­afbeelding 2025-06-13 om 08 10 11" src="https://github.com/user-attachments/assets/db6ef614-e3ab-4700-a1df-fb8705e8737b" />
 
-
+<br>
+<br>
 
 **Detail page - overview**
+This page consists of:
+- breadcrumbs (for navigation)
+- information & related relations
+- basic information about the work of art : type, artist en date 
+- article with more information about the artwork
+
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 08 17 28" src="https://github.com/user-attachments/assets/306e2b17-eaca-41e3-ab7b-bb99ea747b55" />
+
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 08 17 45" src="https://github.com/user-attachments/assets/c3a1fbe3-508a-42fe-b723-1930f6f26972" />
+
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 08 22 52" src="https://github.com/user-attachments/assets/d28cb795-7553-4a17-8a8d-c3d9a02e7598" />
+
+<br>
+<br>
+
 **Detail page - persons**
+This page is almost the same as the previous detail page. The only difference is the personal link to the artists website, the year of their work was presented and information about the artits! 
+
+<img width="1482" alt="Scherm­afbeelding 2025-06-13 om 08 23 28" src="https://github.com/user-attachments/assets/1f2ae399-5c91-43da-9f8f-59b7730cd5cd" />
+
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 08 25 54" src="https://github.com/user-attachments/assets/5b83dd7c-ea1b-4833-9edd-f08e14aaaeb9" />
+
+
+<br>
+<br>
+
 **Archive page - grid & list**
+
+
+
+<br>
+<br>
+
 **Navigation**
