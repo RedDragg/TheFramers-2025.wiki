@@ -68,3 +68,7 @@ This page consists of all the data in de Archive API. For each data is a card wi
 It was very important for the home page to have a good overview of the content, but in a simple and easy lay-out. If you click on a card, you will be linked to the _detail page_. 
 
 
+**Detail page - overview**
+**Detail page - persons**
+**Archive page - grid & list**
+**Navigation**
