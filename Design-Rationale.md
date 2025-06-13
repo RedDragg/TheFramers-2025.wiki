@@ -103,6 +103,7 @@ This page is almost the same as the previous detail page. The only difference is
 <br>
 
 **Archive page - grid & list**
+This page consists of all the information basic information giving in a lay-out purposely made for searching in data. There is also a grid view, which shows images in a grid. The user has a option to search in only images and in only data! Just like the detail page, the archive page also has breadcrumbs for navigation!
 
 <img width="500" alt="Scherm­afbeelding 2025-06-13 om 08 32 19" src="https://github.com/user-attachments/assets/8a578644-d7ff-417b-99db-c3e8dabcce8f" />
 
@@ -113,7 +114,6 @@ This page is almost the same as the previous detail page. The only difference is
 
 
 **Navigation**
-<img width="202" alt="Scherm­afbeelding 2025-06-13 om 08 33 16" src="https://github.com/user-attachments/assets/f3ae31ca-8927-4856-95b7-fb7385946448" />
 
 <img width="300" alt="Scherm­afbeelding 2025-06-13 om 08 33 42" src="https://github.com/user-attachments/assets/4a7da7ae-2d33-4019-9434-4e200c8917b6" />
 
