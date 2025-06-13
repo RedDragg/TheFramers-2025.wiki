@@ -104,9 +104,21 @@ This page is almost the same as the previous detail page. The only difference is
 
 **Archive page - grid & list**
 
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 08 32 19" src="https://github.com/user-attachments/assets/8a578644-d7ff-417b-99db-c3e8dabcce8f" />
 
+<img width="500" alt="Scherm­afbeelding 2025-06-13 om 08 32 34" src="https://github.com/user-attachments/assets/5aed646e-1103-4736-8781-ff10d068070f" />
 
 <br>
 <br>
+
 
 **Navigation**
+<img width="202" alt="Scherm­afbeelding 2025-06-13 om 08 33 16" src="https://github.com/user-attachments/assets/f3ae31ca-8927-4856-95b7-fb7385946448" />
+
+<img width="300" alt="Scherm­afbeelding 2025-06-13 om 08 33 42" src="https://github.com/user-attachments/assets/4a7da7ae-2d33-4019-9434-4e200c8917b6" />
+
+<img width="200" alt="Scherm­afbeelding 2025-06-13 om 08 33 56" src="https://github.com/user-attachments/assets/dd20df48-edd3-4a6b-a757-eb1617c0546c" />
+
+<img width="400" alt="Scherm­afbeelding 2025-06-13 om 08 34 06" src="https://github.com/user-attachments/assets/1d332840-27da-4bb0-aa04-ad7aa3167943" />
+
+<img width="300" alt="Scherm­afbeelding 2025-06-13 om 08 34 23" src="https://github.com/user-attachments/assets/4e4e5ac7-0f32-4b11-b024-9296d8152a61" />
