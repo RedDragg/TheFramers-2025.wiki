@@ -61,10 +61,12 @@ In total we have 10 categories. The categories consists of 6 images, not 1 not 2
 **Home page - All Data**
 <br>
 This page consists of all the data in de Archive API. For each data is a card with the basic content : Img, Title & Category. The reason for this design is : minimalist, clean lay-out and all the important information is available. <br> It was very important for the home page to have a good overview of the content, but in a simple and easy lay-out. If you click on a card, you will be linked to the _detail page_. 
+<br>
+If you :hover over a card, the z-index will be 3 to give the user feedback on which card their selecting. 
+
 
 <img width="500" alt="Scherm­afbeelding 2025-06-13 om 00 01 46" src="https://github.com/user-attachments/assets/1365a210-b4bf-4986-a4f6-8ecae69061ec" />
 
-If you :hover over a card, the z-index will be 3 to give the user feedback on which card their selecting. 
 <img width="400" alt="Scherm­afbeelding 2025-06-13 om 08 14 55" src="https://github.com/user-attachments/assets/30f96560-5c99-4e29-ad3e-b66fb7072549" />
 
 <img width="600" alt="Scherm­afbeelding 2025-06-13 om 08 10 11" src="https://github.com/user-attachments/assets/db6ef614-e3ab-4700-a1df-fb8705e8737b" />
