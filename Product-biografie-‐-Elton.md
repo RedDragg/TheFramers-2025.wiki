@@ -14,6 +14,8 @@ Wat hebben wij gedaan?
 Gesprek gehad met Cas Bol bij Framer Framed.
 
 ## Dag 3
+![Logo](https://github.com/user-attachments/assets/f7b99668-18f5-44e9-94dd-cc1735a31c3c)
+
 Keuze gemaakt voor de opdracht. Opdracht 2 is wat wij hebben gekozen voor de doelgroep.
 
 # Week 2
