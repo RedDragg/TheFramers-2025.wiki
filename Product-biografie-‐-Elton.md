@@ -10,3 +10,5 @@
 ![nav-settings](https://github.com/user-attachments/assets/41d11e84-b9ac-4d10-bab4-e4db5adb0632)
 ![category-test-v1](https://github.com/user-attachments/assets/d3688b72-237b-4d9f-b0d7-21ad20b942f9)
 ![category-v2](https://github.com/user-attachments/assets/6d8e9e38-f138-4b7e-811c-00af88403a43)
+
+![2880x2160a](https://github.com/user-attachments/assets/a24881d3-93fb-4418-a1bc-0dd8da83e626)
