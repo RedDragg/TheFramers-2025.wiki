@@ -99,7 +99,9 @@ De eerste week is niet soepel verlopen. De opdracht is erg onduidelijk, er is no
 Tijdens de meeting met Cyd heb ik voorgelegd wat ik wil de maken 
 <br>
 <ul>
-<li> Toevoegen </li>
+<li> 🔗: https://codepen.io/007design/pen/KWbrWX?editors=1010 </li>
+<li> 🔗: https://codepen.io/shooft/pen/PogNKdx </li>
+<li></li>
 </ul>
 
 
