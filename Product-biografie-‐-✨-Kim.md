@@ -120,6 +120,19 @@ De concepten die ik had bedacht voor onze doelgroep! Ook ben ik 📝 schetsen ga
 <img width="897" alt="Scherm­afbeelding 2025-06-16 om 21 04 40" src="https://github.com/user-attachments/assets/1b8cb5ec-66d2-4ea3-b52f-e57bd0d93a93" />
 
 
+***
+
+_Experimenting met Elton _
+
+<img width="950" alt="Scherm­afbeelding 2025-05-21 om 14 59 58" src="https://github.com/user-attachments/assets/b501828a-4921-4782-9e44-67ef02f1781a" />
+
+<img width="700" alt="Scherm­afbeelding 2025-05-21 om 14 36 37" src="https://github.com/user-attachments/assets/32c755cf-50ee-45de-9950-c5bc096e5591" />
+
+
+
+
+
+
 ## Techniek 2
 _21 mei 2025 met Cyd_
 
@@ -136,6 +149,8 @@ Tijdens de meeting met Cyd heb ik voorgelegd wat ik wil de maken
 <li></li>
 </ul>
 
+
+
 <br>
 
 Test die ik die week heb uitgewerkt:
@@ -146,11 +161,14 @@ Scolling through the works
 <li> 🔗: https://codepen.io/kimvz/pen/RNNXPqg </li>
 <li> 🔗: https://codepen.io/kimvz/pen/MYwwYpN </li>
 
+<img width="700" alt="Scherm­afbeelding 2025-05-22 om 15 25 28" src="https://github.com/user-attachments/assets/a27d557e-1977-482c-b0ea-e50debc42e5c" />
+
 <br>
 Kleuren Framer Framed verzameld 
 <li> 🔗: https://codepen.io/kimvz/pen/ogXvpmQ </li>
 </ul>
 
+<img width="900" alt="Scherm­afbeelding 2025-05-22 om 15 06 43" src="https://github.com/user-attachments/assets/a6122fff-2373-4e3b-9859-097489e5f121" />
 
 
 ## Design 2
@@ -181,33 +199,64 @@ Ik heb zelf ook een poging gedaan om UI elementen uit te werken in Figma om te k
 <img width="400" alt="Scherm­afbeelding 2025-06-16 om 21 14 27" src="https://github.com/user-attachments/assets/f570a141-e1c9-42ba-a92e-09e36fab24e6" />
 
 
+***
+
+Experimenting met data visualisatie op de home page
+
+![Scherm­afbeelding 2025-06-02 om 21 56 23](https://github.com/user-attachments/assets/cf78b3bf-9903-474a-bb74-8a2c07776af3)
+
+![Scherm­afbeelding 2025-06-02 om 21 59 22](https://github.com/user-attachments/assets/a5ca9cc0-be61-4064-ac98-4f398faaa8d7)
+
+
 ## 👩🏻‍💻 Week 4
+
+_28 mei 2025 met Sanne_
+<br>
+Op woensdag heb ik hulp gevraagd aan Sanne omdat ik niet eruit kwam om de home page ul scrollend te krijgen. Ik ben toen naar Sanne gelopen en gevraagd of hij een voorbeeld Codepennetje had waar ik naar kon kijken en dat hij! 
+
+Ik heb die codepen geforked en dingen aangepast want er stonden allemaal andere dingen in, maar nog steeds was het niet helemaal zoals ik wilde! Het was niet goed responsive, de bovenkant en de onderkant van de li vielen weg en het was niet goed genoeg. Maar ik heb wel lopen experimenteren met de codepens.
+
+🔗: https://codepen.io/kimvz/pen/PwqqwbR 
+🔗: https://codepen.io/kimvz/pen/MYwyXwL
+
+_2 juni 2025_
+Ik was er klaar mee dat het niet werkte! Dus ben ik het zelf gaan uitzoeken. Ik ben in de avond voor mijn computer gaan zitten en ben alles opnieuw gaan schrijven om het werkende te krijgen.
+ 
+<img width="900" alt="Scherm­afbeelding 2025-06-16 om 21 31 33" src="https://github.com/user-attachments/assets/c27f2814-bca3-4b21-b7bd-ce117f416331" />
+
+<img width="900" alt="Scherm­afbeelding 2025-06-16 om 21 31 52" src="https://github.com/user-attachments/assets/502f7880-c7b9-4861-94ef-039a99efda64" />
+
+![Scherm­afbeelding 2025-06-02 om 22 08 24](https://github.com/user-attachments/assets/646212cd-0540-424c-ace6-316fd2eb14df)
+
+
+
+
 
 ## Techniek 4
 _3 juni 2025 met Cyd_
 
-toevoegen
-<br>
-Cyd heeft meerdere punten uitgelegd:
-<br>
-<ul>
-<li> Toevoegen </li>
-</ul>
+Het laatste gesprek met code voordat de deadline er is! Tijdens dit gesprek was Abby er ook bij dus werden wij met ze tweeën tegelijkertijd behandeld. Abby haar vragen gingen over de detail page. Ik heb mijn home page all data & per category laten zien en Cyd vond dat er niet teveel images tegelijkertijd weergegeven moeten worden op de category page. 
 
+<br>
 
 ## Design 4
 _3 juni 2025 met Sanne_
 
-toevoegen
-<br>
-Wat er met Sanne is besproken:
-<br>
-<ul>
-<li> Toevoegen </li>
-</ul>
+Ik heb sanne mijn 2 home pagina's laten zien en hij vond de styling basic, maar dit was de bedoeling voor de gebruikers omdat zij een niet te drukke interface moeten hebben. Hij begreep de navigatie ook niet volledig, maar er werd niet veel aandacht aan besteed. 
+
+Teveel images op een category! Het moet uitgedund worden naar 6 of minder.
+
+<img width="759" alt="Scherm­afbeelding 2025-06-16 om 21 34 04" src="https://github.com/user-attachments/assets/bfa1dcfc-5ec7-41eb-b7e3-5d4da8a6afc8" />
 
 
 <br>
 <br>
+
+
+***
+
+
+
 
 ## 👩🏻‍💻 Week 5
+De laatste week van het project. Alles moet nettjes gemaakt worden en werken!
