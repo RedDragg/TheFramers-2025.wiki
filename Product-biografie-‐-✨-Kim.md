@@ -274,6 +274,14 @@ Responsive maken en de scrollable Ul opnieuw schrijven! Ik wilde de vh, vw, scal
 ![Scherm­afbeelding 2025-06-06 om 20 48 16](https://github.com/user-attachments/assets/f4bc9961-1b6c-4a00-aff2-b65db977934f)
 
 
+***
+
+liquid inhoud korter schrijven, maar Laurens heeft super veel geholpen met de liquid inhoud schrijven en zonder zijn uitleg was het heel anders geweest!
+
+<img width="900" alt="Scherm­afbeelding 2025-06-11 om 14 11 38" src="https://github.com/user-attachments/assets/aeb5d79f-9c43-4407-a057-4d6f3d86d14a" />
+
+<img width="1134" alt="Scherm­afbeelding 2025-06-11 om 21 58 53" src="https://github.com/user-attachments/assets/82afdc74-614f-4ddb-b622-e42620e91111" />
+
 
 
 ## Techniek 4
@@ -300,7 +308,10 @@ Teveel images op een category! Het moet uitgedund worden naar 6 of minder.
 ***
 
 
-
-
 ## 👩🏻‍💻 Week 5
 De laatste week van het project. Alles moet nettjes gemaakt worden en werken!
+Testen van je prototype is erg belangrijk! 
+
+<img width="812" alt="Scherm­afbeelding 2025-06-11 om 22 11 24" src="https://github.com/user-attachments/assets/2f5a33a7-6fd7-42ef-a593-a4aa149ed0c2" />
+
+![Scherm­afbeelding 2025-06-11 om 22 16 17](https://github.com/user-attachments/assets/8310d2ea-8bf1-4943-8d8b-5fecb2719637)
