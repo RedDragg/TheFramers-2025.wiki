@@ -53,7 +53,8 @@ We discussed the functionality, but quickly came to the conclusion that this isn
 
 #### My general CSS
 Other then some code questions, I started on the skeleton of the base CSS.
- 
+<img width="500" alt="General CSS" src="https://github.com/user-attachments/assets/1749dbe2-89ff-4202-8143-68e5bc136d7e" />
+
 
 
 ### 🤎 Design review #2
