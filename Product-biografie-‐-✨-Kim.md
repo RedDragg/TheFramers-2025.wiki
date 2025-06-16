@@ -1,6 +1,8 @@
 ## 👩🏻‍💻 Week 1
 Mijn leerdoelen:
-**1) Gebruikerservaring (UX) van mijn project verbeteren ** door het toepassen van technieken zoals View transitions enzv. betere overgangen en visuele aantrekkleijke interfaces & consistency
+<br>
+<br>
+**1) Gebruikerservaring (UX) van mijn project verbeteren** door het toepassen van technieken zoals View transitions enzv. betere overgangen en visuele aantrekkleijke interfaces & consistency
 
 _uitwerken_ : View transitions gebruiken - afspraak met Cyd - na toevoegen van nieuwe technieken, feedback vragen op visuele impact gebruiksvriendelijkheid
 
