@@ -45,9 +45,16 @@ _Mon 18th of May - Fri 22th of May_
 ### 👩🏼‍💻 Code review #2
 _With Victor_
 
-On how to create a function to only see images when the internet/connection is okay. So the user can choose what to see and what data to download/is fetched.
+On how to create a function to only see images when the internet/connection is okay. So the user can choose what to see and what data to download/is fetched. Because, the client liked to see this added to the concept and prototype. 
+
+We discussed the functionality, but quickly came to the conclusion that this isn't possible to make based on how much internet is available, but that lazy loading is the closest thing I can use. Pro of this, is that it loads the content in the viewport when and if the needed amount of internet data is available.
+
 <br>
-My general CSS
+
+#### My general CSS
+Other then some code questions, I started on the skeleton of the base CSS.
+ 
+
 
 ### 🤎 Design review #2
 _With Vassilis_
