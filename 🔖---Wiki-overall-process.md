@@ -64,7 +64,7 @@ During our code reviews we mainly presented the different assignment options and
 
 #### To our individual code reviews #1
 
-🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-code-review-1">
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-code-review-1">Code review # 1</a>
 
 👀 Elton: 
 
