@@ -162,10 +162,23 @@ Tijdens het gesprek met Sanne gaf ik aan dat ik niet zeker ben over ons concept.
 ## 👩🏻‍💻 Week 3
 Voor week 3 gingen de gesprekken niet door, maar ik heb deze week niet stilgezeten! Ik heb veel ge-experimenteerd en heb ervoor gezorgd dat ik week 4 wel zeker iets kon laten zien. 
 
+Voor ons eerste gesprek met Cas had ik een presentatie opgemaakt om ons project te pitchen. Tijdens de Pitch kwam er niet veel feedback van zijn kant want hij had er eigenlijk niet veel aandacht voor.
+
+<img width="800" alt="Scherm­afbeelding 2025-06-16 om 21 11 45" src="https://github.com/user-attachments/assets/18423679-d1a1-4f24-a4df-4320afba71ed" />
+
+
 _26 mei 2025 met Cyd_
+<br>
 Tijdens dit gesprek heb ik samen met mijn groepje de lo-fi wireframes aan Cyd laten zien. We zijn namelijk het concept archive maps gaan uitwerken, Cyd vond dit ook het leukste concept dus dat was super! De wireframes waren onze houdvast voor tijdens het uitwerken van de website. Abby heeft vooral de wireframes uitgewerkt. We kregen een paar feedback puntjes > Goed kijken naar de icoontjes, of de flow goed werkt, navigatie is niet helemaal duidelijk, niet teveel op 1 pagina laten zien!
 
 
+<img width="500" alt="Scherm­afbeelding 2025-06-16 om 21 13 58" src="https://github.com/user-attachments/assets/1b23aeec-7109-4033-b2b1-92d9aeb0146b" />
+
+
+***
+Ik heb zelf ook een poging gedaan om UI elementen uit te werken in Figma om te kijken wat leuk stond. We hebben niet gebruikt, maar ik vond het leuk om hiermee te experimenteren. Ik heb bestaande icons ook aangepast en veranderd naar mijn stijl. 
+
+<img width="400" alt="Scherm­afbeelding 2025-06-16 om 21 14 27" src="https://github.com/user-attachments/assets/f570a141-e1c9-42ba-a92e-09e36fab24e6" />
 
 
 ## 👩🏻‍💻 Week 4
