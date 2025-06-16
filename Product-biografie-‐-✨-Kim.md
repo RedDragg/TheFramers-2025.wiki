@@ -84,11 +84,41 @@ Wat er met Sanne is besproken:
 <li> Terugblik op de weekly nerd van de dag ervoor </li>
 </ul>
 
+
 <br>
 Tijdens het gesprek bij Sanne moest ik mijn opdracht uitleggen. Het is belangrijk tijdens het gesprek dat je goed duidelijk maakt aan andere studenten wie de opdrachtgever is, de doelgroep en wat er precies van je word verwacht van de opdracht, in verband met hoeveel pagina's, welke functionaliteiten enzv.
+
+Tijdens dit gesprek heb ik gevraagd aan Sanne welke doelgroep het beste zou passen bij opdracht. Hij gaf aan dat cognitieve stoornis het moeilijkste zou zijn. Doven zou te makkelijk zijn, dus blinden of mensen met een motorische beperking. Maar de cognitieve stoornis werd niet afgeraden alleen zou het moeilijk zijn. Uiteindelijk werd wel besloten diezelfde week dat we die doelgroep wilden kiezen.
+<br>
 <br>
 
+In week 1 had ik een Figma bestand gemaakt om hierin ons proces bij te houden. Ik had ook frames aangemaakt voor gesprekken en notes. Achteraf gezien hebben we deze nooit gebruikt. Figma is alleen gebruikt voor conceptualiseren, wireframes uitwerken, UI elementen bedenken en de flow om te testen!
+
+<img width="500" alt="Scherm­afbeelding 2025-06-16 om 21 08 26" src="https://github.com/user-attachments/assets/d3b65017-c12a-4d07-80e6-5fbefb07c1de" />
+
+
 ## 👩🏻‍💻 Week 2
+
+In week 2 ben ik onderzoek gaan doen naar de doelgroep die wij gaan gebruiken & ik heb concepten gemaakt voor het project! Als groep hebben wij besloten dat we neurodivergente personen willen kiezen. 
+
+<img width="400" alt="Scherm­afbeelding 2025-06-16 om 21 01 58" src="https://github.com/user-attachments/assets/e7a2de74-ee01-499e-b46e-9cce328b1905" />
+
+<br>
+<br>
+
+***
+
+
+De concepten die ik had bedacht voor onze doelgroep! Ook ben ik 📝 schetsen gaan
+
+<img width="250" alt="Scherm­afbeelding 2025-06-16 om 21 02 54" src="https://github.com/user-attachments/assets/840c5bdd-dfcb-412c-aef9-85844f3da348" />
+
+<img width="250" alt="Scherm­afbeelding 2025-06-16 om 21 03 06" src="https://github.com/user-attachments/assets/51fb776b-0c0f-46f7-b608-5c121a2e8edb" />
+
+<img width="250" alt="Scherm­afbeelding 2025-06-16 om 21 03 14" src="https://github.com/user-attachments/assets/97b04a4f-f990-4d8b-886e-874e14e57b1c" />
+
+<img width="897" alt="Scherm­afbeelding 2025-06-16 om 21 04 40" src="https://github.com/user-attachments/assets/1b8cb5ec-66d2-4ea3-b52f-e57bd0d93a93" />
+
 
 ## Techniek 2
 _21 mei 2025 met Cyd_
@@ -106,6 +136,8 @@ Tijdens de meeting met Cyd heb ik voorgelegd wat ik wil de maken
 <li></li>
 </ul>
 
+<br>
+
 Test die ik die week heb uitgewerkt:
 <ul>
 Scolling through the works
@@ -114,25 +146,26 @@ Scolling through the works
 <li> 🔗: https://codepen.io/kimvz/pen/RNNXPqg </li>
 <li> 🔗: https://codepen.io/kimvz/pen/MYwwYpN </li>
 
+<br>
 Kleuren Framer Framed verzameld 
 <li> 🔗: https://codepen.io/kimvz/pen/ogXvpmQ </li>
 </ul>
 
+
+
 ## Design 2
 _22 mei 2025 met Sanne_
 
-toevoegen
-<br>
-Wat er met Sanne is besproken:
-<br>
-<ul>
-<li> Toevoegen </li>
-</ul>
+Tijdens het gesprek met Sanne gaf ik aan dat ik niet zeker ben over ons concept. Er waren nog steeds onduidelijkheden en deze reflecteerden ook terug in mijn meningen. Ik was nog niet helemaal zeker over wat precies de juiste manier van aanpak en omdat de opdracht erg onduidelijk was, werd het beginnen ook wat lastiger. Sanne gaf aan dat hij het concept wel leuk vond, dus zijn we tijdens dit gesprek vooral gaan richten op: Wat wil je laten zien? Hoe wil je het gaan uitwerken? Hoe gaat dit passen bij de doelgroep? 
 
-<br>
-<br>
 
 ## 👩🏻‍💻 Week 3
+Voor week 3 gingen de gesprekken niet door, maar ik heb deze week niet stilgezeten! Ik heb veel ge-experimenteerd en heb ervoor gezorgd dat ik week 4 wel zeker iets kon laten zien. 
+
+_26 mei 2025 met Cyd_
+Tijdens dit gesprek heb ik samen met mijn groepje de lo-fi wireframes aan Cyd laten zien. We zijn namelijk het concept archive maps gaan uitwerken, Cyd vond dit ook het leukste concept dus dat was super! De wireframes waren onze houdvast voor tijdens het uitwerken van de website. Abby heeft vooral de wireframes uitgewerkt. We kregen een paar feedback puntjes > Goed kijken naar de icoontjes, of de flow goed werkt, navigatie is niet helemaal duidelijk, niet teveel op 1 pagina laten zien!
+
+
 
 
 ## 👩🏻‍💻 Week 4
