@@ -8,7 +8,7 @@ The team members of the project and their roles during.
 #### [Abby de Best](https://github.com/abbydebest)
 * Front-end development
 * Code conventions agent
-* Note taker
+* Note taker & writer of this wiki overal process
 
 #### [Elton Irokromo]()
 * Front-end development
@@ -64,7 +64,7 @@ During our code reviews we mainly presented the different assignment options and
 
 #### To our individual code reviews #1
 
-🤠 Abby: <a href=""
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-code-review-1">
 
 👀 Elton: 
 
