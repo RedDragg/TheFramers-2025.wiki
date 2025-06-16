@@ -1,15 +1,15 @@
 ## 👩🏻‍💻 Week 1
 Mijn leerdoelen:
-1) Gebruikerservaring (UX) van mijn project verbeteren door het toepassen van technieken zoals View transitions enzv. betere overgangen en visuele aantrekkleijke interfaces & consistency
+**1) Gebruikerservaring (UX) van mijn project verbeteren ** door het toepassen van technieken zoals View transitions enzv. betere overgangen en visuele aantrekkleijke interfaces & consistency
 
 _uitwerken_ : View transitions gebruiken - afspraak met Cyd - na toevoegen van nieuwe technieken, feedback vragen op visuele impact gebruiksvriendelijkheid
 
 
-2) Actievere vragen stellen & hulp zoeken
+**2) Actievere vragen stellen & hulp zoeken**
 
 _uitwerken_ : Actievere houding ontwikkelen door elke les of meeting actief mee te denken voor vragen, begrijp ik alle informatie? Zo niet, stel een vraag. Vragen voorbereiden voor de les, misschien check-ins met de docenten, vaker feedback over code of over de manier van werken.
 
-3) Out of the box denken & werken. Dit houdt in : creatieve vaardigheden verbeteren met kleuren, animaties enzv. Experimenteren met nieuwe technieken, kleurencombinaties en anders toepassen. Buiten mijn comfortzone stappen!!
+**3) Out of the box denken & werken.** Dit houdt in : creatieve vaardigheden verbeteren met kleuren, animaties enzv. Experimenteren met nieuwe technieken, kleurencombinaties en anders toepassen. Buiten mijn comfortzone stappen!!
 
 _uitwerken_ : Wekelijks een experimentje uitvoeren - nieuwe kleurencombinatie, layout of animatie. Inspiratie verzamelen en uitproberen, fouten maken hoort bij het proces.
 
