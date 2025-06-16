@@ -51,11 +51,14 @@ We discussed the functionality, but quickly came to the conclusion that this isn
 
 <br>
 
-#### My general CSS
+### My general CSS
 Other then some code questions, I started on the skeleton of the base CSS.
+
+<br>
+
 <img width="500" alt="General CSS" src="https://github.com/user-attachments/assets/1749dbe2-89ff-4202-8143-68e5bc136d7e" />
 
-
+<br>
 
 ### 🤎 Design review #2
 _With Vassilis_
