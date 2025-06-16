@@ -40,6 +40,8 @@ In de eerste versie heb ik een snelle poging gedaan zodat we konden inzien welke
 Bij de tweede versie zie je dus dat er geen sidemenu meer is en dat de manier van veranderen van category in de breadcrumb zit. Ook zie je hierin de footer met een effect dat ie vanachter de main komt. 
 
 ![category-v2](https://github.com/user-attachments/assets/6d8e9e38-f138-4b7e-811c-00af88403a43)
+![category-footer](https://github.com/user-attachments/assets/716446a3-07a5-4903-8b5b-c9495c6e8f91)
+
 
 ***
 
