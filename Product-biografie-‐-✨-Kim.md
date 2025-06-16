@@ -230,6 +230,50 @@ Ik was er klaar mee dat het niet werkte! Dus ben ik het zelf gaan uitzoeken. Ik 
 
 
 
+***
+
+In week 4 heb ik de ul responsive gemaakt, gebruik van clamp op de images, gaps, titels en ben ik de styling gaan perfectioneren. Ik heb natuurlijk ook aan mijn teamsleden gevraagd wat zij het mooiste vonden!
+
+<img width="883" alt="Scherm­afbeelding 2025-06-16 om 21 44 18" src="https://github.com/user-attachments/assets/21a4e53f-a90c-4dae-ac1b-3dc3e6dc43a8" />
+
+Ik heb voor elke category, een kleur eraan gekoppeld zodat het duidelijker is dat er een onderscheid. 
+
+![Scherm­afbeelding 2025-06-02 om 22 21 38](https://github.com/user-attachments/assets/0a273b65-1ee9-4763-ae17-0f91a3f668dc)
+
+Voor de images, om deze meer te onderscheiden van de achtergrond, heb ik een box-shadow toegevoegd aan de buitenkant!
+
+<img width="1000" alt="Scherm­afbeelding 2025-06-03 om 11 21 11" src="https://github.com/user-attachments/assets/e64bb9b2-a6ba-4f17-b9f1-774917dfc66b" />
+
+<img width="1000" alt="Scherm­afbeelding 2025-06-03 om 11 24 05" src="https://github.com/user-attachments/assets/fae3a3fd-c516-436c-bb87-d02ba2b99f7a" />
+
+<img width="1000" alt="Scherm­afbeelding 2025-06-03 om 11 04 47" src="https://github.com/user-attachments/assets/38748888-881e-4ba6-afd1-5e6c00740ce6" />
+
+
+
+***
+
+Ik heb uiteindelijk ook nog geprobeerd om extra onderscheid te maken tussen de li's om een ::before toe te voegen met een blur, maar dit was uiteindelijk niet de juiste oplossing.
+
+
+<img width="400" alt="Scherm­afbeelding 2025-06-03 om 11 34 12" src="https://github.com/user-attachments/assets/db965cb0-aa25-46a4-b4b7-7023deb8a580" />
+
+<img width="400" alt="Scherm­afbeelding 2025-06-03 om 11 36 54" src="https://github.com/user-attachments/assets/12c5e72c-7bb1-477d-96c9-296f1545c384" />
+
+<img width="400" alt="Scherm­afbeelding 2025-06-03 om 11 45 34" src="https://github.com/user-attachments/assets/472e9b3b-73b7-4d44-8581-545872e0e285" />
+
+
+
+***
+
+Responsive maken en de scrollable Ul opnieuw schrijven! Ik wilde de vh, vw, scalable units weghalen en deze omschrijven naar rems. Er stonden ook grid in en deze heb ik allemaal veranderd naar flex. 
+
+![Scherm­afbeelding 2025-06-06 om 20 19 21](https://github.com/user-attachments/assets/afabf74e-b277-4433-949a-0b63157749ae)
+
+![Scherm­afbeelding 2025-06-06 om 20 46 25](https://github.com/user-attachments/assets/816074fa-95d1-42cc-9c6a-607b0f1b34e0)
+
+![Scherm­afbeelding 2025-06-06 om 20 48 16](https://github.com/user-attachments/assets/f4bc9961-1b6c-4a00-aff2-b65db977934f)
+
+
 
 
 ## Techniek 4
