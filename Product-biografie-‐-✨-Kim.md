@@ -1,4 +1,17 @@
 ## 👩🏻‍💻 Week 1
+Mijn leerdoelen:
+1) Gebruikerservaring (UX) van mijn project verbeteren door het toepassen van technieken zoals View transitions enzv. betere overgangen en visuele aantrekkleijke interfaces & consistency
+
+uitwerken : View transitions gebruiken - afspraak met Cyd - na toevoegen van nieuwe technieken, feedback vragen op visuele impact gebruiksvriendelijkheid
+
+
+2) Actievere vragen stellen & hulp zoeken
+
+uitwerken : Actievere houding ontwikkelen door elke les of meeting actief mee te denken voor vragen, begrijp ik alle informatie? Zo niet, stel een vraag. Vragen voorbereiden voor de les, misschien check-ins met de docenten, vaker feedback over code of over de manier van werken.
+
+3) Out of the box denken & werken. Dit houdt in : creatieve vaardigheden verbeteren met kleuren, animaties enzv. Experimenteren met nieuwe technieken, kleurencombinaties en anders toepassen. Buiten mijn comfortzone stappen!!
+
+uitwerken : Wekelijks een experimentje uitvoeren - nieuwe kleurencombinatie, layout of animatie. Inspiratie verzamelen en uitproberen, fouten maken hoort bij het proces.
 
 ## Meeting 1 met opdrachtgever
 _13 mei 2025_
@@ -328,4 +341,17 @@ Testen van je prototype is erg belangrijk!
 Design rationale opmaken, ik heb deze content gemaakt en de code review uitgeschreven. 
 
 <img width="478" alt="Scherm­afbeelding 2025-06-16 om 21 55 08" src="https://github.com/user-attachments/assets/4073f4b9-814f-4425-8b67-4769ac6a5cf6" />
+
+
+***
+
+Ook heb ik in de laatste week nog hulp gevraagd aan Cyd over de view transitions. Ik had haar artikel gelezen over de transitions. Ook had ik haar css conference speech geluisterd en deze was super goed! Ik had het na die dag uitgeprobeerd, maar overal online werd het veel moeilijker gemaak dan het in het echt is! Toen ik samen met Cyd ben gaan zitten, hadden we het binnen 10 minuten gefixt! 
+
+<img width="607" alt="Scherm­afbeelding 2025-06-16 om 22 01 47" src="https://github.com/user-attachments/assets/ef7cc499-86ab-4ccf-a5b8-727701715370" />
+
+
+
+***
+# reflectie op de leerdoelen
+
 
