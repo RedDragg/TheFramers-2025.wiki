@@ -354,6 +354,16 @@ Ook heb ik in de laatste week nog hulp gevraagd aan Cyd over de view transitions
 
 
 ***
-# reflectie op de leerdoelen
+# reflectie op project & leerdoelen
+Dit project was echt een rollercoaster van emoties. Het begin van het project (eerste 2 weken) van het project gingen erg moeizaam. De opdracht was niet duidelijk, geen duidelijke API en de opdrachtgever was niet blij. Maar door onze samenwerking in het groepje en adviezen vragen aan docenten, aan de opdrachtgever en vooral op elkaar bouwen is het gelukt om door deze moeizame start heen te komen. 
+<br>
+<br>
+Ik heb vanaf het begin van het project mijn houding aan te passen en goed gebruik te maken van de vraag uurtjes. Ik heb bijvoorbeeld in mijn proces meerdere keren aangegeven dat ik om hulp heb gevraagd met code schrijven bij docenten als bij mijn groepsgenoten. Ik heb vaak samen ge-experimenteerd met Elton, maar ook vaak aan Abby haar mening gevraagd aangezien zij een pro is in de UX experience en het verbeteren van consistency op een website. Ook heb ik voor liquid of routes van de websites hulp gevraagd aan Laurens. Daarom vind ik wel zeker dat ik **leerdoel 2 heb behaald.**
+<br>
+<br> 
+Leerdoel 1 ging over gebruikerservaring verbeteren. Ik heb van de home page meerdere versies gemaakt en opnieuw verbeterd totdat de experience goed was. Ik heb gelet op consistency, ik heb gebruik gemaakt van view transitions (afspraak met Cyd), ook zijn de visuele elementen op de home pagina op de all content als op de per category consistent & visueel aantrekkelijk en het past bij de stijling. **Leerdoel 1 behaald!**
+<br>
+<br>
+Leerdoel 3 ging over out of the box denken. Ik heb vaak ge-experimenteerd voor de home page. Hiervoor heb ik vaak in oplossingen moeten denken. Ook heb ik tijdens het conceptualiseren van de concepten echt out of the box moeten denken, waardoor ik uitkwam op 3 compleet verschillende concepten die alle 3 super leuk waren om uit te werken. Out of the box denken heb ik laten zien in het oplossen van problemen op de home page, het gebruik van nieuwe technieken zoals transform translate, 3D in css, clamp en natuurlijk manieren om de interface te verbeteren voor onze doelgroep die specifieke eisen heeft. Ik vind dat de home page out of the box is voor onze doelgroep, maar nog steeds binnen de eisen valt, **dus leerdoel 3 behaalt**
 
 
