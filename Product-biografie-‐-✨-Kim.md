@@ -194,6 +194,13 @@ Tijdens dit gesprek heb ik samen met mijn groepje de lo-fi wireframes aan Cyd la
 
 
 ***
+
+Ook is er deze week getest. Ik had de testen opgemaakt en deze konden dan uitgevoerd worden!
+
+<img width="1160" alt="Scherm­afbeelding 2025-06-16 om 21 55 52" src="https://github.com/user-attachments/assets/350d50df-e96d-4c0d-ae4d-5162809b9d14" />
+
+
+***
 Ik heb zelf ook een poging gedaan om UI elementen uit te werken in Figma om te kijken wat leuk stond. We hebben niet gebruikt, maar ik vond het leuk om hiermee te experimenteren. Ik heb bestaande icons ook aangepast en veranderd naar mijn stijl. 
 
 <img width="400" alt="Scherm­afbeelding 2025-06-16 om 21 14 27" src="https://github.com/user-attachments/assets/f570a141-e1c9-42ba-a92e-09e36fab24e6" />
@@ -315,3 +322,10 @@ Testen van je prototype is erg belangrijk!
 <img width="812" alt="Scherm­afbeelding 2025-06-11 om 22 11 24" src="https://github.com/user-attachments/assets/2f5a33a7-6fd7-42ef-a593-a4aa149ed0c2" />
 
 ![Scherm­afbeelding 2025-06-11 om 22 16 17](https://github.com/user-attachments/assets/8310d2ea-8bf1-4943-8d8b-5fecb2719637)
+
+![IMG_2412](https://github.com/user-attachments/assets/b53a6182-e87a-4a05-9220-f41bbdeb4ff1)
+
+Design rationale opmaken, ik heb deze content gemaakt en de code review uitgeschreven. 
+
+<img width="478" alt="Scherm­afbeelding 2025-06-16 om 21 55 08" src="https://github.com/user-attachments/assets/4073f4b9-814f-4425-8b67-4769ac6a5cf6" />
+
