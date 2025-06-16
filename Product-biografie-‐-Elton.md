@@ -52,23 +52,60 @@ heb ik alles wat past bij elkaar toegevoegd en gemerged met de code van de ander
 ## eindversie Archivemaps
 
 ### lightmode
+List
+
 <img src="https://github.com/user-attachments/assets/101f6ebb-be82-493f-8fd5-8da68a2b0d54" width=550></img>
+
+Grid
+
 <img src="https://github.com/user-attachments/assets/6c534a52-b0ff-43ce-8fb7-0a1e524c00ab" width=550></img>
 
 ### Darkmode
+List
+
 <img src="https://github.com/user-attachments/assets/88256bb1-aa3b-4912-9937-51e69d58ee14" width=550></img>
+
+Grid
+
 <img src="https://github.com/user-attachments/assets/c125c2ac-95d5-4eef-b7fa-ceeab8f72430" width=550></img>
 
 ***
 
 ## Responsiveness 
 ![category-responsive](https://github.com/user-attachments/assets/fc7f746a-0d2c-4046-9239-5de403d10e88)
-![category-hovers](https://github.com/user-attachments/assets/58938091-6d8a-4992-98ff-2d668e173a96)
-![category-pagination-grid](https://github.com/user-attachments/assets/cace5896-7443-4e96-b6be-deeb10ae6a5c)
-![category-pagiantion-list](https://github.com/user-attachments/assets/bc4e89a7-c27b-4b81-bc7f-3f236f84acbf)
-![category-responsive](https://github.com/user-attachments/assets/fc7f746a-0d2c-4046-9239-5de403d10e88)
-![category-settings](https://github.com/user-attachments/assets/1490c895-87bd-46b8-8e39-524532ccc2a5)
+
+## Categories
+Samen met Laurens hebben we het wisselen van categorieën in een select form gezet zodat de gebruiker gemakkelijker kan wisselen van categorieën.
+
 ![category-switch](https://github.com/user-attachments/assets/924a2c39-deeb-41d0-902e-0eae56fa5823)
-![category-perpage](https://github.com/user-attachments/assets/c4be3a3d-cd74-4737-bc55-4169478f8477)
+
+## Pagination
+Ook heb ik met liquid en javascript een pagination aangemaakt. Ook heb je de functie om het aantal items per pagina te kiezen. Dit laat ik vervolgens ook weer terugzien in een p element.
+
+- items per page
+
+![category-perpage](https://github.com/user-attachments/assets/c4be3a3d-cd74-4737-bc55-4169478f8477)</li>
+
+
+- pagination-list
+
+![category-pagiantion-list](https://github.com/user-attachments/assets/bc4e89a7-c27b-4b81-bc7f-3f236f84acbf)
+
+
+- pagination-grid
+
+![category-pagination-grid](https://github.com/user-attachments/assets/cace5896-7443-4e96-b6be-deeb10ae6a5c)
+
+## hovers en legenda
+Voor de hovers heb ik de kleuren van de categorieën gebruikt. Op hover geef ik de tr een background met een opacity van .3 en ook krijgt de tr op hover een border met de volledige kleur van de categorie(dus geen opacity). De legenda is er om het duidelijker te maken wat de kleuren betekenen.
+
+
+![category-hovers](https://github.com/user-attachments/assets/58938091-6d8a-4992-98ff-2d668e173a96) <img src="https://github.com/user-attachments/assets/67d957ac-909b-40f5-afc3-244b10ade05e" width=150></img>
+
+## settings
+Als laatste heb ik de settings toegevoegd in de website. Dit is ook dynamisch voor alle paginas van de website. 
+
+![category-settings](https://github.com/user-attachments/assets/1490c895-87bd-46b8-8e39-524532ccc2a5)
+
 
 
