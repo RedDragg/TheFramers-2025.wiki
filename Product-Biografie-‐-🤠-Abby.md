@@ -91,6 +91,12 @@ Natural neural differences, rather than defects or disorders
 🔗 https://www.wix.com/studio/blog/what-is-neurodiversity-in-web-design?utm_source=google&utm_medium=cpc&utm_campaign=20954991247%5E160638040449%5Esearch%20-	%20us&experiment_id=%5E%5E689640761941%5E&gad_source=1&gad_campaignid=20954991247&gbraid=0AAAAADwEfwWAvBD9m5Q5-hcl8H3kVS9zv&gclid=Cj0KCQjwxJvBBhDuARIsAGUgNfgSah4sJkU9n_ztwn7XtRndf83OmL4oBhoMmQysccgfTjmGdi67cZEaAt_tEALw_wcB
 🔗 https://neurodiversity.design/
 
+### First concept
+My first concept for a different view of the FRAMER FRAMED data. A concept based on my research, where the user has a playful view and interaction of the data, but doesn't go through a big flow or get lost easily. With the circle carousel, the user can browse through the data,   during which the information on the left changes based on the project in view. This way the user only sees one page and doesn't get lost.
+![IMG_9216 1](https://github.com/user-attachments/assets/0081e567-64d2-459f-b9c0-a31e5ea47c76)
+![inspiration](https://github.com/user-attachments/assets/084f6920-0313-4450-b3d6-dfda5211d18e)
+
+
 # 🫶🏼 Week 2
 _Mon 18th of May - Fri 22th of May_
 
@@ -120,7 +126,7 @@ During the second design review I presented our concept and our struggles with t
 * Start from a way of filtering the data and build your tailored concept around this more logical way of viewing and going through the data
     * For example by artist
 * Archive folder drawer is a cool idea, that gives a nice overview of the data
-* Folders are the main thing now, not the art
+* Folders are the main thing now, not the art, maybe change this?
 
 # 🍸 Week 3
 
