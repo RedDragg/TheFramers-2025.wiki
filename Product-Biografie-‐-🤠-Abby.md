@@ -132,8 +132,15 @@ During the second design review I presented our concept and our struggles with t
 # 🍸 Week 3
 _Mon 26th of May - (Wed 28th of May)Fri 30th of May_
 
-
+Sketches
+Wireframes
+Detail page
+Switch
+Test #1
 
 # 🪩 Week 4
+* Attempt relations carousel
+* Responsive
 
 # 🔥 Week 5
+Breadcrumbs
