@@ -303,19 +303,27 @@ To continue working on our concept and prototype, we listed everything and featu
 
 ### New concept
 After our code and design reviews, we received quite some feedback on our concept and point of view on the project. We were still struggling with how to display the immense amount of data in a logical, information structured way. 
-We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary accessible. Other than that the concept was designed and tailored to the target group. 
+We realised that our initial idea, of making a website with archive folders and letting people filter through them by year, expositions and alphabetical for example, wasn't necessary more accessible. Other than that the concept was designed and tailored to the target group. 
 While in fact, it is better to review the data and information architecture first and design a concept based on that.
 
-The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual flow) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest. Based on all of these insights we decided to keep the general concept the same, but divide the data into categories for better information architecture and less information overload.
+The problem with the current archive, for the target group, lies in two things. The visual disorder(many effects, motion and no visual flow) and the disorder in navigation and information architecture. The last one, you don't really know where you are currently in the flow, what type of content you're looking at and how it's related to the rest. Based on all of these insights we decided to keep the general concept the same, but divide the data into categories for better information architecture and less information overload. These categories are based on the tags/types of Framer Framed's data. This way the data/information already gets split up and the flow is shortend and more concice.
 
 # 🎀 Week 3
-### Stand-up Cyd
+_Mon 26th of May_
 
+### Stand-up Cyd
+During this general meeting we received further feedback from Cyd on our tweaked concept, after which we weren't quite sure what to do anymore, at first.
+
+* Niet vragen aan hem wat hij wilt zien, maar vertellen wat we aan hem gaan laten zien bij een volgende meeting
+* Wireframes beter uitwerken
+* Maak de flow en minder information overload duidelijk
+* Wel alle data laten zien? Ik vond dit juist een goed idee en lijkt me ook goed werken voor de doelgroep
+* Focussen op informatie architectuur is goed, maar kan op een betere manier
+* Hoe kun je duidelijk verschil maken tussen categorieën en wat daarbij hoort/in zit
 
 ### Final combined concept
 
-### FRAMER FRAMED Wireframes
-Mon 26th May
+### FRAMER FRAMED meeting Wireframes
 
 During this meeting we talked through our general process and how we shifted our point of view to better the information architecture, then showed our combined and final concept in me-fi wireframes. 
 
@@ -342,11 +350,13 @@ What we'll show and deliver in week 4:
 ### Data and endpoints
 ### Filters
 ### Test plan preps
+### Tests
 
 # ❤️‍🔥 Week 4
+
 _Mon 2th June_
 
-During this meeting we've talked about the process that we made within the week. We've worked on finishing the Me-wireframes, the results of the testing, as well as the first coded web pages. The feedback on the wireframes was positive. There were some points on the use of icons and leaving away small images, which was totally understandable. Also the tip of making a animation on the logo was a pretty good idea that Abby will work out! Further along the meeting, we talked about our learning goals and that it's important to not forget what your goals were. 
+During this meeting we've talked about the process that we made within the week. We've worked on finishing the Me-wireframes, the results of the testing, as well as the first coded web pages. The feedback on the wireframes was positive. There were some points on the use of icons and leaving away small images, which was totally understandable. Also the tip of making a animation on the logo was a pretty good idea! Further along the meeting, we talked about our learning goals and that it's important to not forget what your goals were. 
 
 Tue 3th June
 
