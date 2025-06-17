@@ -64,7 +64,7 @@ During our code reviews we mainly presented the different assignment options and
 
 #### To our individual code reviews #1
 
-🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-code-review-1">Code review # 1</a>
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-code-review-1" target="_blank"> code review # 1</a>
 
 👀 Elton: 
 
@@ -80,7 +80,7 @@ During our first design review we mainly discussed the objective of the assignme
 
 #### To our individual design reviews #1
 
-🤠 Abby: 
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-design-review-1" target="_blank"> design review # 1</a>
 
 👀 Elton:
 
@@ -176,21 +176,32 @@ Design: Figma
 
 ### Target group
 
-To decide our target group, we choose between users with a visual- or mobile impairment or a cognitive disorder. Hence, we all recently designed for users with a visual or mobile impairment, we choose a new target group for us, with a cognitive disorder. Also, it is a frequently occurring disability, that is also much overlooked in webdesign and development and looking at the current Framer Framed website, with an overload of information and unusual navigation, a suitable target group. 
+To decide our target group, we choose between users with a visual- or mobile impairment or a cognitive disorder. Hence, we all recently designed for users with a visual or mobile impairment, we choose a new target group for us, with a cognitive disorder. Also, it is a frequently occurring disability, that is also much overlooked in webdesign and development and looking at the current Framer Framed website, with an overload of information and unusual navigation, a suitable target group. After our research(see right below) we decided to focus on two specific disorder, ADHD and autism. This to keep the group more concise and easier for us to focus on.
+
+<br>
+
+### Research
+Everyone choose two or three specific cognitive disorders to do research on
+
+**To our individual research**
+
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#target-group-research" target="_blank"> Research autism & dyslexia</a>
+
+👀 Elton: 
+
+✨ Kim: 
+
+🕹️ Laurens:
 
 <br>
 
 ### Concepts
 
-We then started on generating concepts for the website tailored to the target group. Everyone choose two or three specific cognitive disorders to do research on and design concepts for.
-
-<br>
-
-### Research
+We then started on generating concepts for the website tailored to the target group. Everyone came up with one or multiple concepts based ont their research and a first small design in the form of a sketch.
 
 **To our individual research**
 
-🤠 Abby: 
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#target-group-research" target="_blank"> Abby's concept</a>
 
 👀 Elton: 
 
@@ -204,12 +215,29 @@ We then started on generating concepts for the website tailored to the target gr
 
 After pitching our concepts to each other, we decided to go with Kim's concepts, first the archive folder concept and the blueprint maps as a second concept. This because, we liked the realistic and logical way of navigating in both concepts. Which we though would be clear for our target group, whom prefer predictiveness.
 
+**To our individual concepts**
+
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#first-concept" target="_blank"> Abby's concept</a>
+
+👀 Elton: 
+
+✨ Kim: 
+
+🕹️ Laurens:
+
 ## 👩🏼‍💻 Week 2
 ### FRAMER FRAMED Data 
 _Mon 19th May_
 
 During our second meet up with Framer Framed we briefly pitched our research and concepts. We received the question/feedback of how this specific concept would help our target group more then the current website. 
-During the rest of the meeting we discussed how we could get access to the archive data and what we need(endpoints) in order to use the data in the website.
+During the rest of the meeting we discussed some additional add-ons, possibilities and how we could get access to the archive data and what we need(endpoints) in order to use the data in the website.
+
+This resulted in a small list:
+- Static pages moeten ook toegevoegd worden
+- Lijstje naar Paul met welke data we willen
+- Alt text AI generator and parse to json
+- Goed onderbouwen waarom dit wel werkt voor mensen met autisme en adhd
+- Geen breedband internet concept
 
 After this meeting, we started contemplating if our concept suited the vision and expectations of our client. While discussing and working together on what endpoints and data we needed form Framer Framed, together with the other team, we proceeded to develop our archive folders concept. 
 
@@ -220,7 +248,7 @@ To continue working on our concept and prototype, we listed everything and featu
 
 * ** Abby**
   * General styling(with Kim)
-  * UI elements(with Kim)
+  * UI elements(with Kim and Elton)
   * Detail page
   * View without images
   * WCAG requirements
@@ -229,6 +257,7 @@ To continue working on our concept and prototype, we listed everything and featu
 
 * **Elton**
   * Code home page folders
+  * UI elements(with Abby and Elton)
   * Relations & connections
   * Progressive enhancement
 
@@ -236,7 +265,7 @@ To continue working on our concept and prototype, we listed everything and featu
   * Loading/error state of drawer opening
   * Home page (overview of the content)
   * General styling(with Abby)
-  * UI elements(with Abby)
+  * UI elements(with Abby and Elton)
   * Transitions/(micro)animations (view transitions - agreement with Cyd)
 
 * **Laurens**
@@ -248,7 +277,7 @@ To continue working on our concept and prototype, we listed everything and featu
 ### Code review #2
 **To our individual code reviews #2**
 
-🤠 Abby:
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-code-review-2" target="_blank"> Code Review #2</a>
 
 👀 Elton:
 
@@ -261,7 +290,8 @@ To continue working on our concept and prototype, we listed everything and featu
 ### Design review #2
 **To our individual design reviews #2**
 
-🤠 Abby:
+🤠 Abby: <a href="https://github.com/RedDragg/TheFramers-2025/wiki/Product-Biografie-%E2%80%90-%F0%9F%A4%A0-Abby#-design-review-2
+" target="_blank"> Design Review #2</a>
 
 👀 Elton:
 
