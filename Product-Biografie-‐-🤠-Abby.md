@@ -130,6 +130,9 @@ During the second design review I presented our concept and our struggles with t
 * Folders are the main thing now, not the art, maybe change this?
 
 # 🍸 Week 3
+_Mon 26th of May - (Wed 28th of May)Fri 30th of May_
+
+
 
 # 🪩 Week 4
 
