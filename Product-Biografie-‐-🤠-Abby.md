@@ -132,15 +132,83 @@ During the second design review I presented our concept and our struggles with t
 # 🍸 Week 3
 _Mon 26th of May - (Wed 28th of May)Fri 30th of May_
 
-Sketches
-Wireframes
-Detail page
-Switch
-Test #1
+* Sketches
+* Wireframes
+* Detail page
+* Switch
+* Test #1
+****Wat willen we bevestigd hebben/achter komen met deze test?****
+
+****Observatie wireframes V2 ****
+****Observatie ****
+
+* Theme trekt meteen de aandacht
+* Switchen tussen categorieën en content meteen duidelijk eerste ingeving, wordt wel pas duidelijk na een paar keer klikken om het verschil te * zien
+* Naar exhibitions gaat makkelijk
+* Meerdere images is wel duidelijk
+* Scrollen is cruciaal om meer/verder te navigeren
+* Title plaatsing is vrij duidelijk
+* Heeft goed ook voor detail en verschillen tussen de detailschermen
+* Relations valt pas later op
+* Next knoppen vallen ook wat later op, maar is wel meteen duidelijk wat het doet
+* Breadcrumbs trekken aandacht en besvestigen de locatie van de gebruiker in de flow
+* Zoeken wordt ook pas later gebruikt maar is wel goed vindbaar
+* Klikken op de relaties is een eerste ingeving
+* Framer framed logo trekt niet aan om op te klikken
+
+****Opdrachten****
+* Stel je wilt iets over de persoon of kunstenaar te weten willen komen, waar zou je iets hierover kunnen vinden?
+
+Als artiest meerdere heeft, categorieën eerst navigeren, waarschijnlijk hier alle personen/exposities die erbij horen
+Via categorieën ook naar ex en dan op de naam onder de ex klikken om naar de persoon pagina te gaan
+
+* Stel je wilt de content opgedeeld zien in categorieën, hoe zou je dit doen?
+
+Categorieën knop gebruiken
+
+* Stel je wilt de content niet in afbeeldingen, maar in een tabel overzicht. Waar en hoe zou je dit doen?
+
+Gaat ervan uit dat alle content op alfabetische volgorde is
+Tabel view wordt niet gevonden/valt niet op
+
+* Stel je wilt de content en personen die gerelateerd zijn aan een expositie zien? Waar en hoe zou je dit doen?
+
+Eerst navigeren naar een expositie en vanaf daar de relatieknop gebruiken
+
+****Vragen****
+* Vind je de table view fijn(er)? Waarom wel/waarom niet?
+Als je gaat voor sfeer, afbeeldingen
+Gaat ervanuit dat titel hier wel verwerkt is en wanneer deze eindigd
+Tabel is duidelijk en overzichtelijk, vooral filtering hierbij belangrijk
+Voor specifieke zoeken naar een expo tabel handig
+
+Tweede optie speelser, houd wel van een beetje chaos, meer eigen, heel zakelijk
+
+* Welk detail scherm heeft je voorkeur en waarom?
+Eerste heeft meteen voorkeur, omdat alle tekst meteen in beeld 
+Fijn dat de hoofdinfo/details meteen bovenaan staan
+Heeft door dat je bij de details je ‘nogsteeds’ in het rijtje van alle content zit
+Overlappen is leuk en meteen duidelijk dat er meerdere afb zijn
+
+* Waren de relaties vindbaar/op een logische plek voor jou?
+Het voelde wel logisch maar dacht eigenlijk dat de thema knop hiervoor was
+Dat je bij de info bent is erg duidelijk
+
+* Is het kunnen bekijken van de content op twee verschillende manieren fijn/handig naar jou mening?
+Title lijst zegt mij niet zo veel, categorieën helpt overzicht te geven, samenhangende dingen en pictogrammen 
+
+* Hoe vind je het scrollen door alle content?
+Scrollen is wel een eerste ingeving, als het helemaal werkt nog duidelijker
+
+* Is het menu ingeklapt duidelijk?
+Uitgeklapt is fijner, lijkt ingeklapt alleen een logo
 
 # 🪩 Week 4
 * Attempt relations carousel
+
+
 * Responsive
 
 # 🔥 Week 5
 Breadcrumbs
+<img width="1840" alt="breadcrumbs" src="https://github.com/user-attachments/assets/91122751-d0eb-4362-a7f4-b6130d11321b" />
