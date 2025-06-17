@@ -93,6 +93,7 @@ Natural neural differences, rather than defects or disorders
 
 ### First concept
 My first concept for a different view of the FRAMER FRAMED data. A concept based on my research, where the user has a playful view and interaction of the data, but doesn't go through a big flow or get lost easily. With the circle carousel, the user can browse through the data,   during which the information on the left changes based on the project in view. This way the user only sees one page and doesn't get lost.
+
 ![IMG_9216 1](https://github.com/user-attachments/assets/0081e567-64d2-459f-b9c0-a31e5ea47c76)
 ![inspiration](https://github.com/user-attachments/assets/084f6920-0313-4450-b3d6-dfda5211d18e)
 
