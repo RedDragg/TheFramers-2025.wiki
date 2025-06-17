@@ -133,14 +133,20 @@ During the second design review I presented our concept and our struggles with t
 _Mon 26th of May - (Wed 28th of May)Fri 30th of May_
 
 * Sketches
+
+
 * Wireframes
 * Detail page
-* Switch
-* Test #1
-****Wat willen we bevestigd hebben/achter komen met deze test?****
+My main code part was the detail page, which I fully coded and made responsive.
 
-****Observatie wireframes V2 ****
-****Observatie ****
+* Switch
+I made the switch between the information on the detail page by using 
+
+* Test #1
+**Wat willen we bevestigd hebben/achter komen met deze test?**
+
+**Observatie wireframes V2 **
+**Observatie **
 
 * Theme trekt meteen de aandacht
 * Switchen tussen categorieën en content meteen duidelijk eerste ingeving, wordt wel pas duidelijk na een paar keer klikken om het verschil te * zien
