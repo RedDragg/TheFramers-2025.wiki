@@ -133,20 +133,33 @@ During the second design review I presented our concept and our struggles with t
 _Mon 26th of May - (Wed 28th of May)Fri 30th of May_
 
 * Sketches
-
+![IMG_9374](https://github.com/user-attachments/assets/993b577a-c4e4-4d3b-b4ae-910ebab37f97)
+![IMG_9373](https://github.com/user-attachments/assets/e142e3a8-5528-4fb7-9562-ca214bea634d)
 
 * Wireframes
+After our general with Cyd, we weren't sure what to do anymore, so I decided to make some wireframes of how i thought we could combine the two concepts. This ended up being our main wireframes and take away for the design, lay-out and flow.
+![wireframes def](https://github.com/user-attachments/assets/66156c0e-ed0a-4d16-a030-329b61c683a3)
+
+
 * Detail page
 My main code part was the detail page, which I fully coded and made responsive.
+<img width="1840" alt="detailpage" src="https://github.com/user-attachments/assets/6c1713db-7acf-4d90-9f8a-fffe1afad405" />
+
+<img width="1840" alt="Screenshot 2025-06-05 at 13 58 40" src="https://github.com/user-attachments/assets/8c1d0864-0320-4610-b688-40b1f7f79461" />
+<img width="1840" alt="Screenshot 2025-06-05 at 13 59 09" src="https://github.com/user-attachments/assets/c6983a66-c99c-41f0-98ad-350e5f0c86e2" />
+<img width="1840" alt="Screenshot 2025-06-05 at 13 59 30" src="https://github.com/user-attachments/assets/fea64b68-51dd-4d35-8947-5bc019418766" />
 
 * Switch
-I made the switch between the information on the detail page by using 
+I made the switch between the information on the detail page by using a form with two detail elements and a summary. With CSS styling I have made it look like you switch between two inline pages, while in fact you just open a details element. This way you have all the benefits for accessibility without having to add it and you do not need JS to make the interaction work!
+
+SOURCE: [details switch](https://codepen.io/mrdanielschwarz/pen/xxvXRxj)
+SOURCE: [CSS tricks](https://css-tricks.com/using-styling-the-details-element/)
 
 * Test #1
-**Wat willen we bevestigd hebben/achter komen met deze test?**
+****Wat willen we bevestigd hebben/achter komen met deze test?****
 
-**Observatie wireframes V2 **
-**Observatie **
+****Observatie wireframes V2 ****
+****Observatie ****
 
 * Theme trekt meteen de aandacht
 * Switchen tussen categorieën en content meteen duidelijk eerste ingeving, wordt wel pas duidelijk na een paar keer klikken om het verschil te * zien
@@ -211,10 +224,22 @@ Uitgeklapt is fijner, lijkt ingeklapt alleen een logo
 
 # 🪩 Week 4
 * Attempt relations carousel
+In an attempt to make the relations lay-out I had earlier designed. I wanted to create small carousels that contained the different relation types with which the user could click through them. Only I had not thought of the fact that this content is dynamic and that this could be a problem if I only wanted to use html and css. So I asked Claude AI for help.
 
+SOURCE: [Claude help](https://claude.ai/share/c64ed09f-b38e-43dd-9e66-0857c750e883)
+![DETAIL Page - 📎 Relations](https://github.com/user-attachments/assets/766ff7cc-dbbd-413b-b6e0-7c345d58f3f1)
+<img width="1825" alt="Screenshot 2025-06-05 at 21 29 26" src="https://github.com/user-attachments/assets/6bebd1fa-47da-436a-8eb5-a5454074bf64" />
+<img width="1840" alt="relations" src="https://github.com/user-attachments/assets/bcd718a1-3a9b-4cd1-8f16-e9260e8cae41" />
+
+I eventually decided to make a list of the relations because the carousel with dynamic content was to error sensitive. This list design also suited the FF style better.
 
 * Responsive
+To make the detail page responsive, I wanted to change the view/order of the items. When on mobile screen, there's not much space so the image should be up top followed by the text and content. On desktop there is much more space and the most important text can be up top functioning as an overview of the information of this project. So I wrapped all this content into a flexbox and changed their order with @media query to visually achieve this. 
+<img width="1840" alt="responsive" src="https://github.com/user-attachments/assets/48194f0f-82f2-480c-a8ea-bea73dea3f2c" />
 
 # 🔥 Week 5
-Breadcrumbs
+* Breadcrumbs
+
+Breadcrumbs were crucial to the navigation, so I asked Cyd for help.
+
 <img width="1840" alt="breadcrumbs" src="https://github.com/user-attachments/assets/91122751-d0eb-4362-a7f4-b6130d11321b" />
