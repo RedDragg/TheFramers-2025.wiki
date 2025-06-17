@@ -37,10 +37,62 @@ Likewise with the first design review, there wasn't any design to get feedback o
 
 <br>
 
+### Target group research
+For my research I gathered information and insights on the cognitive disorders autism and dyslexia:
+
+### Neurodiversity and web design research
+
+**What is neurodiversity?**
+Natural neural differences, rather than defects or disorders
+
+**What influences their browsing experience and what is important?**
+**Autism**
+* Heightened sensitivity to sensory stimulation
+* Difficulties in understanding implicit content
+
+**Important to better the experience**
+* Predictable navigation
+* Filtering options
+* Clear concise text
+* Avoid abstract language, idioms, or figurative speech
+* Avoiding automatic media play and flashing images
+* Use clear feed forward and give feedback
+* Calm and soft muted colours in scheme 
+
+**Dyslexia**
+* Primarily affects reading abilities
+* Difficulty with text heavy websites
+
+**Important to better the experience**
+* Easy to read fonts, sans-serif over serif
+* Adequate spacing between lines and words
+* Audio description
+
+**Important/idea’s**
+* Clear labels
+* Breadcrumbs
+* Clear visual hierarchy
+* Use descriptive button
+* Quiet or focus mode
+* Use icons with text
+* Number the projects
+
+* Video’s and audio descriptions
+
+* Sidebar/custom menu lay-out
+* Make the breadcrumbs the star
+* Go through everything one by one
+* Doorlinken op hover
+* Doorlinken and make connections visually clear
+
+
+**Sources:**
+🔗 https://adchitects.co/blog/design-for-neurodiversity
+🔗 https://www.wix.com/studio/blog/what-is-neurodiversity-in-web-design?utm_source=google&utm_medium=cpc&utm_campaign=20954991247%5E160638040449%5Esearch%20-	%20us&experiment_id=%5E%5E689640761941%5E&gad_source=1&gad_campaignid=20954991247&gbraid=0AAAAADwEfwWAvBD9m5Q5-hcl8H3kVS9zv&gclid=Cj0KCQjwxJvBBhDuARIsAGUgNfgSah4sJkU9n_ztwn7XtRndf83OmL4oBhoMmQysccgfTjmGdi67cZEaAt_tEALw_wcB
+🔗 https://neurodiversity.design/
+
 # 🫶🏼 Week 2
 _Mon 18th of May - Fri 22th of May_
-
-<br>
 
 ### 👩🏼‍💻 Code review #2
 _With Victor_
@@ -75,5 +127,3 @@ During the second design review I presented our concept and our struggles with t
 # 🪩 Week 4
 
 # 🔥 Week 5
-
-# 🥡 Week 6
