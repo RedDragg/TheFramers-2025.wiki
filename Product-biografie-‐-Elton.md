@@ -110,11 +110,159 @@ Als laatste heb ik de settings toegevoegd in de website. Dit is ook dynamisch vo
 ![category-settings](https://github.com/user-attachments/assets/1490c895-87bd-46b8-8e39-524532ccc2a5)
 
 ***
+
+***
 # Reflectie
 
-## heb ik mijn doelen behaald?
+Aan het begin van dit project was het nogal een chaos en het voelde echt alsof wij als team aan het rennen waren als een kip zonder kop. Dit betekende dat wij de eerste paar weken alleen maar aan ideeën hebben gedacht zonder enige echte richting. Het project draaide ook om de database van Framer Framed hoe wij die beter kunnen visualiseren, maar zonder enige echte database in de eerste paar weken nam ook wel energie weg van de team om gemotiveerd te blijven. Ik vond het stressvol.
 
+Toen we eenmaal een database in handen kregen, kwamen de ideeën eruit en konden wij eindelijk van start gaan met de echte website. Dit motiveerde ons als team omdat wij eindelijk een richting hebben kunnen vinden. 
 
+De teamwork ging niet zo soepel als we hadden gewild, dit omdat er toch wat meningsverschillen in het design waren in de groep. Dit hebben wij toch wel kunnen oplossen door een middenweg te vinden en natuurlijk ook docenten derbij te betrekken. De mening van een ander buiten ons team om hielp toch wel enorm bij het vinden van een middenweg. 
 
+Naar mijn mening vond ik het nogal chaotisch en hadden wij het beter kunnen aanpakken vanaf week 1. Alvast werken met fake data bijvoorbeeld. 
 
+## Mijn doelen.
+
+### Leerdoel 1
+Mijn eerste leerdoel was het gebruikmaken van meer pen en papier. Tijdens onze conceptualisatie fase werd ik geforceerd door mij teamgenoten om pen en papier te gebruiken. Dit heb ik uiteindelijk opgepakt en zo heb ik een paar designs gemaakt met pen en papier.
+
+![afbeelding](https://github.com/user-attachments/assets/d7f6db14-ef64-4455-a3cf-accdc7a0de58)
+![afbeelding](https://github.com/user-attachments/assets/82225cdf-3a8c-4fb1-9707-f7db238ce342)
+![afbeelding](https://github.com/user-attachments/assets/878ea672-6d73-41fa-8717-0fe09fdd3194)
+![afbeelding](https://github.com/user-attachments/assets/298648ff-1849-4c36-a9b0-c6e9ea45a156)
+![afbeelding](https://github.com/user-attachments/assets/ee69ed7f-3a50-4186-9af5-db2f3d75c605)
+
+### Leerdoel 2
+Mijn tweede leerdoel was het gebruikmaken van de :root. Meer variabelen in CSS gebruiken.
+
+`
+      :root {
+      /* Fonts */
+      --favorit-regular: 'Favorit regular', Arial, Helvetica, sans-serif;
+
+      /* Styling & weight */
+      --text-weight: 200;
+      --regular-weight: 300;
+
+      /* Font sizes – mobile */
+      --h1-small: 2rem;
+      --h2-small: 1.75rem;
+      --h3-small: 1.5rem;
+      --h4-small: 1.25rem;
+      --p-small: 1rem;
+
+      /* Font sizes – desktop */
+      --h1: 2.6rem;
+      --h2: 1.3rem;
+      --h3: 1.75rem;
+      --h4: 1.5rem;
+      --p: 1.125rem;
+
+      /* Buttons
+        Primary button
+        Secondary button */
+
+      /* Colors */
+      --color-primary: #1a73e8;
+      --color-primary-hover: #1669c1;
+      --color-secondary: #e8f0fe;
+      --color-text: var(--deep-black);
+      --color-text-light: white;
+      --color-background: #ffffff;
+      --color-muted: #5f6368;
+
+      --deep-black: #121212;
+      --bright-white: white;
+
+      /* nav reset and save buttons */
+      --nav-save-button-bg: gray;
+      --nav-save-button-bg-hover: rgb(112, 112, 112);
+      --nav-reset-button-bg: gray;
+      --nav-reset-button-bg-hover: rgb(112, 112, 112);
+
+      /* logo colors */
+      --framer-framed-logo: black;
+      --svg-color: white;
+      --nav-bg-color: black;
+      --nav-color: white;
+
+      --menu-color: white;
+
+      /* archive styling */
+      --color-border-td-archive: black;
+      --archive-grid-list-border: solid 1px black;
+      --table-tr-background: #eaeaea;
+      --table-tr-background-odd: #f5f5f5;
+      --table-tr-background-hover: rgb(255, 0, 0, 0.1);
+
+      /* archive pagination */
+      --pagination-buttons-bg: #aaa;
+      --pagination-buttons-border: #f9f9f9;
+      --pagination-buttons-bg-disabled: #e3e3e3;
+      --pagination-buttons-bg-active: #333;
+      --pagination-buttons-color-active: #fff;
+      --pagination-buttons-border-color-active: #333;
+      --pagination-buttons-color-hover: #ddd;
+
+      /* types color */
+      --exhibition-color: #e53935;
+      --launch-color: #fb8c00;
+      --debat-color: #fdd835;
+      --symposium-color: #43a047;
+      --exhibition-program-color: #1e88e5;
+      --public-program-color: #3949ab;
+      --performance-color: #8e24aa;
+      --film-screening-color: #6a1b9a;
+      --talk-color: #b83e6b;
+      --educational-color: #00acc1;
+
+      /* Transparantie variabele */
+      --archive-table-bg-hover-alpha: .2;
+
+      /* Kleuren in rgb (zonder # en zonder rgb() wrapper) */
+      --archive-exhibition-color-hover: 229, 57, 53;    /* #e53935 */
+      --archive-launch-color-hover: 251, 140, 0;        /* #fb8c00 */
+      --archive-debat-color-hover: 253, 216, 53;        /* #fdd835 */
+      --archive-symposium-color-hover: 67, 160, 71;     /* #43a047 */
+      --archive-exhibition-program-color-hover: 30, 136, 229;  /* #1e88e5 */
+      --archive-public-program-color-hover: 57, 73, 171;       /* #3949ab */
+      --archive-performance-color-hover: 142, 36, 170;  /* #8e24aa */
+      --archive-film-screening-color-hover: 106, 27, 154; /* #6a1b9a */
+      --archive-talk-color-hover: 184, 62, 107;         /* #b83e6b */
+      --archive-educational-color-hover: 0, 172, 193;   /* #00acc1 */
+
+      /* breadcrumbs color */
+      --breadcrumbs-color: #555;
+
+      /* Spacing & responsiveness */
+      --padding-content-mobile: 1.1rem;
+      }
+
+      /* darkmode active */
+      body:has(#dark-mode-toggle:checked) {
+        --color-text: #e8eaed;
+        --color-text-light: #121212;
+        --color-background: #121212;
+        --color-muted: #9aa0a6;
+      
+        /* navigatie */
+        --color-border-td-archive: #e8eaed;
+        --framer-framed-logo: white;
+        --svg-color:rgb(255, 255, 255);
+        /* archive table */
+        --table-tr-background-hover: rgb(65, 0, 0);
+        --table-tr-background: #2c2c2c;
+        --table-tr-background-odd: #1f1f1f;
+      
+        --archive-grid-list-border: solid 1px white;
+      
+        --deep-black: white;
+      
+        transition: color 0.5s ease, background 0.5s ease;
+      }
+`
+
+### Leerdoel 3
+Voor mijn laatste leerdoel wilde ik de focus leggen op samenwerken in een team. Dus dit betekende dat ik meer eerlijk moet zijn in het design en wat ik vind. Dit zorgde natuurlijk wel voor meningsverschillen in de team en ik heb geleerd om ook los te laten en door te gaan. Want soms is een eerlijke mening natuurlijk wel goed maar op zijn tijd moet je ook weten wanneer je moet loslaten.
 
