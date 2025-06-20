@@ -109,5 +109,12 @@ Als laatste heb ik de settings toegevoegd in de website. Dit is ook dynamisch vo
 
 ![category-settings](https://github.com/user-attachments/assets/1490c895-87bd-46b8-8e39-524532ccc2a5)
 
+***
+# Reflectie
+
+## heb ik mijn doelen behaald?
+
+
+
 
 
